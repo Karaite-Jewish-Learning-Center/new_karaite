@@ -1,0 +1,1386 @@
+{
+  "verses": {
+    "genesis:1:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:1",
+        "header": 0,
+        "entries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "genesis:1:2": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:2",
+        "header": 11,
+        "entries": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:2",
+        "header": 44,
+        "entries": [
+          45
+        ]
+      }
+    ],
+    "genesis:1:3": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:3",
+        "header": 20,
+        "entries": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      }
+    ],
+    "genesis:1:4": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:4",
+        "header": 28,
+        "entries": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      }
+    ],
+    "genesis:1:5": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:5",
+        "header": 36,
+        "entries": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ]
+      }
+    ],
+    "genesis:1:6": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:6",
+        "header": 46,
+        "entries": [
+          47,
+          48,
+          49
+        ]
+      }
+    ],
+    "genesis:1:9": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:9",
+        "header": 50,
+        "entries": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ]
+      }
+    ],
+    "genesis:1:10": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:10",
+        "header": 59,
+        "entries": [
+          60
+        ]
+      }
+    ],
+    "genesis:1:11": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:11",
+        "header": 61,
+        "entries": [
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70
+        ]
+      }
+    ],
+    "genesis:1:12": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:12",
+        "header": 71,
+        "entries": [
+          72,
+          73
+        ]
+      }
+    ],
+    "genesis:1:13": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:13",
+        "header": 74,
+        "entries": [
+          75,
+          76,
+          77
+        ]
+      }
+    ],
+    "genesis:1:14": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:14",
+        "header": 78,
+        "entries": [
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102
+        ]
+      }
+    ],
+    "genesis:1:26": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:26",
+        "header": 103,
+        "entries": [
+          104,
+          105,
+          106,
+          107
+        ]
+      }
+    ],
+    "genesis:1:27": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 1:27",
+        "header": 108,
+        "entries": [
+          109
+        ]
+      }
+    ],
+    "genesis:2:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 2:1",
+        "header": 110,
+        "entries": [
+          111,
+          112,
+          113
+        ]
+      }
+    ],
+    "genesis:2:2": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 2:2",
+        "header": 114,
+        "entries": [
+          115,
+          116,
+          117,
+          118
+        ]
+      }
+    ],
+    "genesis:2:3": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 2:3",
+        "header": 119,
+        "entries": [
+          120,
+          121,
+          122
+        ]
+      }
+    ],
+    "genesis:2:9": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 2:9",
+        "header": 123,
+        "entries": [
+          124,
+          125
+        ]
+      }
+    ],
+    "genesis:2:17": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 2:17",
+        "header": 126,
+        "entries": [
+          127
+        ]
+      }
+    ],
+    "genesis:3:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 3:1",
+        "header": 128,
+        "entries": [
+          129,
+          130,
+          131
+        ]
+      }
+    ],
+    "genesis:3:5": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 3:5",
+        "header": 132,
+        "entries": [
+          133
+        ]
+      }
+    ],
+    "genesis:3:7": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 3:7",
+        "header": 134,
+        "entries": [
+          135,
+          136,
+          137,
+          138
+        ]
+      }
+    ],
+    "genesis:3:11": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 3:11",
+        "header": 139,
+        "entries": [
+          140
+        ]
+      }
+    ],
+    "genesis:3:22": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 3:22",
+        "header": 141,
+        "entries": [
+          142,
+          143,
+          144,
+          145
+        ]
+      }
+    ],
+    "genesis:4:7": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 4:7",
+        "header": 146,
+        "entries": [
+          147,
+          148,
+          149,
+          150
+        ]
+      }
+    ],
+    "genesis:4:15": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 4:15",
+        "header": 151,
+        "entries": [
+          152,
+          153,
+          154
+        ]
+      }
+    ],
+    "genesis:6:3": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 6:3",
+        "header": 155,
+        "entries": [
+          156,
+          157,
+          158,
+          159,
+          160
+        ]
+      }
+    ],
+    "genesis:6:6": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 6:6",
+        "header": 161,
+        "entries": [
+          162,
+          163,
+          164
+        ]
+      }
+    ],
+    "genesis:6:9": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 6:9",
+        "header": 165,
+        "entries": [
+          166
+        ]
+      }
+    ],
+    "genesis:9:3": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 9:3",
+        "header": 167,
+        "entries": [
+          168,
+          169,
+          170
+        ]
+      }
+    ],
+    "genesis:9:4": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 9:4",
+        "header": 171,
+        "entries": [
+          172,
+          173,
+          174,
+          175
+        ]
+      }
+    ],
+    "genesis:9:5": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 9:5",
+        "header": 176,
+        "entries": [
+          177,
+          178,
+          179,
+          180,
+          181,
+          182
+        ]
+      }
+    ],
+    "genesis:9:6": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 9:6",
+        "header": 183,
+        "entries": [
+          184,
+          185,
+          186,
+          187,
+          188
+        ]
+      }
+    ],
+    "genesis:10:19": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 10:19",
+        "header": 189,
+        "entries": [
+          190,
+          191,
+          192,
+          193,
+          194,
+          195
+        ]
+      }
+    ],
+    "genesis:11:9": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 11:9",
+        "header": 196,
+        "entries": [
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208
+        ]
+      }
+    ],
+    "genesis:11:10": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 11:10",
+        "header": 209,
+        "entries": [
+          210,
+          211
+        ]
+      }
+    ],
+    "genesis:12:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 12:1",
+        "header": 212,
+        "entries": [
+          213,
+          214,
+          215,
+          216,
+          217
+        ]
+      }
+    ],
+    "genesis:15:8": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 15:8",
+        "header": 218,
+        "entries": [
+          219
+        ]
+      }
+    ],
+    "genesis:15:13": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 15:13",
+        "header": 220,
+        "entries": [
+          221,
+          222
+        ]
+      }
+    ],
+    "genesis:17:9": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 17:9",
+        "header": 223,
+        "entries": [
+          224
+        ]
+      }
+    ],
+    "genesis:17:10": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 17:10",
+        "header": 225,
+        "entries": [
+          226
+        ]
+      }
+    ],
+    "genesis:17:11": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 17:11",
+        "header": 227,
+        "entries": [
+          228,
+          229,
+          230
+        ]
+      }
+    ],
+    "genesis:17:12": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 17:12",
+        "header": 231,
+        "entries": [
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239
+        ]
+      }
+    ],
+    "genesis:17:13": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 17:13",
+        "header": 240,
+        "entries": [
+          241,
+          242,
+          243,
+          244
+        ]
+      }
+    ],
+    "genesis:17:14": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 17:14",
+        "header": 245,
+        "entries": [
+          246,
+          247,
+          248,
+          249
+        ]
+      }
+    ],
+    "genesis:18:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 18:1",
+        "header": 250,
+        "entries": [
+          251,
+          252
+        ]
+      }
+    ],
+    "genesis:18:17": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 18:17",
+        "header": 253,
+        "entries": [
+          254,
+          255
+        ]
+      }
+    ],
+    "genesis:18:18": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 18:18",
+        "header": 256,
+        "entries": [
+          257
+        ]
+      }
+    ],
+    "genesis:18:19": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 18:19",
+        "header": 258,
+        "entries": [
+          259,
+          260
+        ]
+      }
+    ],
+    "genesis:18:25": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 18:25",
+        "header": 261,
+        "entries": [
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271,
+          272,
+          273
+        ]
+      }
+    ],
+    "genesis:22:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 22:1",
+        "header": 274,
+        "entries": [
+          275,
+          276
+        ]
+      }
+    ],
+    "genesis:22:2": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 22:2",
+        "header": 277,
+        "entries": [
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285
+        ]
+      }
+    ],
+    "genesis:22:8": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 22:8",
+        "header": 286,
+        "entries": [
+          287
+        ]
+      }
+    ],
+    "genesis:22:12": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 22:12",
+        "header": 288,
+        "entries": [
+          289
+        ]
+      }
+    ],
+    "genesis:22:14": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 22:14",
+        "header": 290,
+        "entries": [
+          291,
+          292,
+          293
+        ]
+      }
+    ],
+    "genesis:23:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 23:1",
+        "header": 294,
+        "entries": [
+          295,
+          296
+        ]
+      }
+    ],
+    "genesis:24:12": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 24:12",
+        "header": 297,
+        "entries": [
+          298
+        ]
+      },
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 24:12",
+        "header": 305,
+        "entries": [
+          306
+        ]
+      }
+    ],
+    "genesis:24:13": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 24:13",
+        "header": 299,
+        "entries": [
+          300
+        ]
+      }
+    ],
+    "genesis:24:14": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 24:14",
+        "header": 301,
+        "entries": [
+          302,
+          303,
+          304
+        ]
+      }
+    ],
+    "genesis:25:19": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 25:19",
+        "header": 307,
+        "entries": [
+          308
+        ]
+      }
+    ],
+    "genesis:25:31": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 25:31",
+        "header": 309,
+        "entries": [
+          310,
+          311,
+          312,
+          313,
+          314
+        ]
+      }
+    ],
+    "genesis:27:28": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 27:28",
+        "header": 315,
+        "entries": [
+          316,
+          317,
+          318,
+          319,
+          320
+        ]
+      }
+    ],
+    "genesis:28:10": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 28:10",
+        "header": 321,
+        "entries": [
+          322
+        ]
+      }
+    ],
+    "genesis:28:11": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 28:11",
+        "header": 323,
+        "entries": [
+          324,
+          325
+        ]
+      }
+    ],
+    "genesis:28:12": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 28:12",
+        "header": 326,
+        "entries": [
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341
+        ]
+      }
+    ],
+    "genesis:28:20": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 28:20",
+        "header": 342,
+        "entries": [
+          343,
+          344,
+          345,
+          346,
+          347,
+          348
+        ]
+      }
+    ],
+    "genesis:28:22": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 28:22",
+        "header": 349,
+        "entries": [
+          350,
+          351
+        ]
+      }
+    ],
+    "genesis:30:40": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 30:40",
+        "header": 352,
+        "entries": [
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          363,
+          364,
+          365,
+          366,
+          367,
+          368
+        ]
+      }
+    ],
+    "genesis:32:4": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 32:4",
+        "header": 369,
+        "entries": [
+          370,
+          371,
+          372
+        ]
+      }
+    ],
+    "genesis:32:33": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 32:33",
+        "header": 373,
+        "entries": [
+          374,
+          375,
+          376
+        ]
+      }
+    ],
+    "genesis:35:29": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 35:29",
+        "header": 377,
+        "entries": [
+          378,
+          379
+        ]
+      }
+    ],
+    "genesis:37:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 37:1",
+        "header": 380,
+        "entries": [
+          381
+        ]
+      }
+    ],
+    "genesis:38:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 38:1",
+        "header": 382,
+        "entries": [
+          383,
+          384
+        ]
+      }
+    ],
+    "genesis:38:8": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 38:8",
+        "header": 385,
+        "entries": [
+          386
+        ]
+      }
+    ],
+    "genesis:38:9": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 38:9",
+        "header": 387,
+        "entries": [
+          388,
+          389
+        ]
+      }
+    ],
+    "genesis:41:1": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 41:1",
+        "header": 390,
+        "entries": [
+          391
+        ]
+      }
+    ],
+    "genesis:41:8": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 41:8",
+        "header": 392,
+        "entries": [
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400
+        ]
+      }
+    ],
+    "genesis:42:1": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:1",
+        "header": 0,
+        "entries": [
+          1
+        ]
+      }
+    ],
+    "genesis:42:2": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:2",
+        "header": 2,
+        "entries": [
+          3
+        ]
+      }
+    ],
+    "genesis:42:4": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:4",
+        "header": 5,
+        "entries": [
+          6
+        ]
+      }
+    ],
+    "genesis:42:6": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:6",
+        "header": 8,
+        "entries": [
+          9
+        ]
+      }
+    ],
+    "genesis:42:7": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:7",
+        "header": 10,
+        "entries": [
+          11
+        ]
+      }
+    ],
+    "genesis:42:8": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:8",
+        "header": 12,
+        "entries": [
+          13
+        ]
+      }
+    ],
+    "genesis:42:9": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:9",
+        "header": 14,
+        "entries": [
+          15
+        ]
+      }
+    ],
+    "genesis:42:10": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:10",
+        "header": 16,
+        "entries": [
+          17
+        ]
+      }
+    ],
+    "genesis:42:11": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:11–13",
+        "header": 18,
+        "entries": [
+          19
+        ]
+      }
+    ],
+    "genesis:42:12": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:11–13",
+        "header": 18,
+        "entries": [
+          19
+        ]
+      }
+    ],
+    "genesis:42:13": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:11–13",
+        "header": 18,
+        "entries": [
+          19
+        ]
+      }
+    ],
+    "genesis:42:14": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:14",
+        "header": 20,
+        "entries": [
+          21
+        ]
+      }
+    ],
+    "genesis:42:15": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:15",
+        "header": 22,
+        "entries": [
+          23
+        ]
+      }
+    ],
+    "genesis:42:16": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:16",
+        "header": 24,
+        "entries": [
+          25
+        ]
+      }
+    ],
+    "genesis:42:17": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:17",
+        "header": 26,
+        "entries": [
+          27
+        ]
+      }
+    ],
+    "genesis:42:19": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:19",
+        "header": 29,
+        "entries": [
+          30
+        ]
+      }
+    ],
+    "genesis:42:21": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:21",
+        "header": 32,
+        "entries": [
+          33
+        ]
+      }
+    ],
+    "genesis:42:22": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:22",
+        "header": 34,
+        "entries": [
+          35
+        ]
+      }
+    ],
+    "genesis:42:23": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:23",
+        "header": 36,
+        "entries": [
+          37
+        ]
+      }
+    ],
+    "genesis:42:24": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:24",
+        "header": 38,
+        "entries": [
+          39
+        ]
+      }
+    ],
+    "genesis:42:25": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:25",
+        "header": 40,
+        "entries": [
+          41
+        ]
+      }
+    ],
+    "genesis:42:27": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:27",
+        "header": 43,
+        "entries": [
+          44
+        ]
+      }
+    ],
+    "genesis:42:28": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:28",
+        "header": 45,
+        "entries": [
+          46
+        ]
+      }
+    ],
+    "genesis:42:33": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:33",
+        "header": 48,
+        "entries": [
+          49
+        ]
+      }
+    ],
+    "genesis:42:35": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:35",
+        "header": 51,
+        "entries": [
+          52
+        ]
+      }
+    ],
+    "genesis:42:36": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:36",
+        "header": 53,
+        "entries": [
+          54
+        ]
+      }
+    ],
+    "genesis:42:37": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:37–38",
+        "header": 55,
+        "entries": [
+          56
+        ]
+      }
+    ],
+    "genesis:42:38": [
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:37–38",
+        "header": 55,
+        "entries": [
+          56
+        ]
+      },
+      {
+        "text_id": "genesis-keter-torah",
+        "ref": "Gen 42:38",
+        "header": null,
+        "entries": [
+          57
+        ]
+      }
+    ],
+    "genesis:44:18": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 44:18",
+        "header": 401,
+        "entries": [
+          402
+        ]
+      }
+    ],
+    "genesis:46:7": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 46:7",
+        "header": 403,
+        "entries": [
+          404,
+          405,
+          406,
+          407,
+          408
+        ]
+      }
+    ],
+    "genesis:46:8": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 46:8",
+        "header": 409,
+        "entries": [
+          410,
+          411,
+          412,
+          413
+        ]
+      }
+    ],
+    "genesis:47:28": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 47:28",
+        "header": 414,
+        "entries": [
+          415,
+          416,
+          417,
+          418
+        ]
+      }
+    ],
+    "genesis:50:25": [
+      {
+        "text_id": "ali-ibn-suleiman-genesis",
+        "ref": "Gen 50:25",
+        "header": 419,
+        "entries": [
+          420,
+          421,
+          422,
+          423,
+          424,
+          425
+        ]
+      }
+    ]
+  }
+}

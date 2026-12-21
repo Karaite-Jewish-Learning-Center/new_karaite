@@ -3397,3 +3397,217 @@ sup.fn-marker:hover {
         object-fit: contain;
     }
 }
+
+/* Biblical verses shown between a commentary's comments (Verses toggle) */
+.verse.bible-passage {
+    display: block;
+    padding: var(--space-lg) 0 var(--space-sm);
+    padding-left: 28px;
+    border-bottom: none;
+}
+
+.bible-passage-title {
+    font-family: var(--font-hebrew);
+    font-size: 1.3rem;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: var(--space-sm);
+}
+
+.bible-passage-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: var(--space-md) var(--space-lg);
+}
+
+.bible-passage-text.single-column {
+    grid-template-columns: 1fr;
+}
+
+.bible-passage-hebrew {
+    font-family: var(--font-hebrew);
+    font-size: 1.3rem;
+    line-height: 1.9;
+    color: var(--hebrew-color);
+    direction: rtl;
+    text-align: right;
+}
+
+.bible-passage-english {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+
+.bible-verse-num {
+    font-family: var(--font-sans);
+    font-size: 0.7em;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+@media (max-width: 768px) {
+    .bible-passage-title {
+        font-size: 1.2rem;
+    }
+    .bible-passage-text {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+        padding: var(--space-md);
+    }
+    .bible-passage-hebrew {
+        font-size: 1.2rem;
+    }
+}
+
+/* Tanakh reader: verses with commentary. A click opens the comments in the side panel. */
+.verse-comments-hint {
+    max-width: 1100px;
+    margin: 0 auto var(--space-sm);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.tanakh-verse.has-comments {
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.tanakh-verse.comments-open {
+    background: var(--bg-tertiary);
+}
+
+.tanakh-verse.has-comments .verse-num {
+    cursor: pointer;
+    color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent);
+}
+
+.tanakh-verse.has-comments .verse-num:hover,
+.tanakh-verse.comments-open .verse-num {
+    background: var(--accent);
+    color: white;
+}
+
+.side-panel.verse-comments-panel {
+    width: 560px;
+    right: -560px;
+}
+
+.side-panel.verse-comments-panel.open {
+    right: 0;
+}
+
+.vc-verse {
+    padding: var(--space-sm) var(--space-md);
+    margin-bottom: var(--space-lg);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.vc-verse-hebrew {
+    font-family: var(--font-hebrew);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--hebrew-color);
+    direction: rtl;
+    text-align: right;
+}
+
+.vc-verse-english {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-top: var(--space-xs);
+}
+
+.vc-section-title {
+    margin: 0 0 var(--space-sm);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.vc-work {
+    margin-bottom: var(--space-lg);
+}
+
+.vc-work-title {
+    font-weight: 600;
+    color: var(--text-primary);
+    padding-bottom: var(--space-xs);
+    border-bottom: 1px solid var(--border);
+}
+
+.vc-work-author {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-left: var(--space-xs);
+}
+
+.vc-comment {
+    padding: var(--space-md) 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.vc-comment:last-child {
+    border-bottom: none;
+}
+
+.vc-ref {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-xs);
+}
+
+.vc-hebrew {
+    font-family: var(--font-hebrew);
+    font-size: 1.15rem;
+    line-height: 1.9;
+    color: var(--hebrew-color);
+    direction: rtl;
+    text-align: right;
+    margin-bottom: var(--space-sm);
+}
+
+.vc-english {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--english-color);
+}
+
+.vc-notes {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    padding: var(--space-sm) var(--space-md);
+    margin-top: var(--space-sm);
+    background: var(--bg-tertiary);
+    border-radius: 6px;
+}
+
+.vc-notes.rtl-comments {
+    direction: rtl;
+    text-align: right;
+}
+
+.vc-comment .citation-link-btn {
+    margin-top: var(--space-sm);
+}
+
+@media (max-width: 600px) {
+    .side-panel.verse-comments-panel {
+        width: 100vw;
+        right: -100vw;
+    }
+}

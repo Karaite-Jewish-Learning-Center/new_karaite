@@ -1,6 +1,6 @@
 {
   "Commentary": {
-    "General": [
+    "Ali ibn Suleiman": [
       {
         "id": "ali-ibn-suleiman-genesis",
         "title_en": "Commentary on Genesis",
@@ -13,11 +13,21 @@
           "glossary",
           "commentary"
         ]
+      }
+    ],
+    "Keter Torah by H. Aaron ben Elijah": [
+      {
+        "id": "genesis-keter-torah",
+        "title_en": "Genesis - Keter Torah",
+        "title_he": "בראשית - כתר תורה",
+        "author_en": "H. Aaron ben Elijah",
+        "has_intro": false
       },
       {
         "id": "deuteronomy-keter-torah",
         "title_en": "Deuteronomy - Keter Torah",
         "title_he": "דברים - כתר תורה",
+        "author_en": "H. Aaron ben Elijah",
         "has_intro": false
       }
     ]

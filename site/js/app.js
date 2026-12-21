@@ -10,6 +10,7 @@ let showTransliteration = true;
 let showEnglish = true;
 let showComments = true;
 let commentsMode = localStorage.getItem('commentsMode') || 'inline-english'; // 'inline-english', 'inline-full', 'panel'
+let showVerses = localStorage.getItem('showVerses') !== 'false';
 let currentTab = 'text';
 
 // Audio state
@@ -1550,6 +1551,7 @@ async function showText(textId) {
         const response = await fetch(`data/texts/${textId}.json`);
         if (!response.ok) throw new Error('Text not found');
         currentText = await response.json();
+        if (showVerses) await loadVerseBooks(currentText);
         // Reset to a tab that exists on this text
         const validTabs = new Set(['text']);
         if (currentText.sections?.intro) validTabs.add('intro');
@@ -1603,6 +1605,72 @@ function renderDiglotArticle(article) {
     `;
 }
 
+// Biblical verses shown between the comments of a commentary. A commentary marks each group of
+// comments with a header entry ({is_header: true, verse_ref: "Gen 42:1" or "Gen 42:11–13"});
+// with Verses on, the header shows the verses themselves, from data/tanakh.
+const bibleBookCache = {};
+
+function parseVerseRef(ref) {
+    const m = /^((?:I{1,2}\s+)?[A-Za-z]+)\.?\s+(\d+):(\d+)(?:\s*[-–]\s*(\d+))?$/.exec((ref || '').trim());
+    if (!m) return null;
+    const bookId = getBookId(m[1]);
+    if (!bookId) return null;
+    const first = parseInt(m[3], 10);
+    return { bookId, chapter: parseInt(m[2], 10), first, last: m[4] ? parseInt(m[4], 10) : first };
+}
+
+function verseHeaderRefs(text) {
+    const lists = [text?.content || []];
+    Object.values(text?.sections || {}).forEach(section => lists.push(section.content || []));
+    return lists.flat().filter(v => v.is_header).map(v => parseVerseRef(v.verse_ref)).filter(Boolean);
+}
+
+async function loadVerseBooks(text) {
+    const ids = [...new Set(verseHeaderRefs(text).map(r => r.bookId))].filter(id => !bibleBookCache[id]);
+    await Promise.all(ids.map(async id => {
+        try {
+            const response = await fetch(`data/tanakh/${id}.json`);
+            if (response.ok) bibleBookCache[id] = await response.json();
+        } catch (e) {
+            console.error('Failed to load verses for', id, e);
+        }
+    }));
+}
+
+async function toggleVerses() {
+    showVerses = !showVerses;
+    localStorage.setItem('showVerses', showVerses ? 'true' : 'false');
+    if (showVerses) await loadVerseBooks(currentText);
+    renderText();
+}
+
+// The verse block that replaces a header entry when Verses is on; '' when it cannot be shown,
+// so the plain header is rendered instead.
+function renderBiblePassage(v, i) {
+    if (!showVerses || !v.is_header) return '';
+    const ref = parseVerseRef(v.verse_ref);
+    const chapter = ref && bibleBookCache[ref.bookId]?.chapters?.find(c => c.chapter === ref.chapter);
+    const verses = chapter ? chapter.verses.filter(x => x.verse >= ref.first && x.verse <= ref.last) : [];
+    if (!verses.length) return '';
+    const number = x => verses.length > 1 ? `<span class="bible-verse-num">${x.verse}</span> ` : '';
+    const hebrew = showHebrew
+        ? `<div class="bible-passage-hebrew" dir="rtl" lang="he">${verses.map(x => number(x) + x.hebrew).join(' ')}</div>` : '';
+    const english = showEnglish || !showHebrew
+        ? `<div class="bible-passage-english">${verses.map(x => number(x) + x.english).join(' ')}</div>` : '';
+    return `
+        <div class="verse bible-passage" data-index="${i}" ${v.section_id ? `id="${v.section_id}"` : ''}>
+            <div class="bible-passage-title">${formatText(v.english || v.verse_ref)}</div>
+            <div class="bible-passage-text ${hebrew && english ? '' : 'single-column'}">${hebrew}${english}</div>
+        </div>
+    `;
+}
+
+// A header marked verse_only stands for verses the commentary passes over: it shows the verses
+// when Verses is on and nothing otherwise, but keeps its id so table-of-contents links still land.
+function verseOnlyAnchor(v) {
+    return v.section_id ? `<div class="verse-anchor" id="${v.section_id}"></div>` : '';
+}
+
 function renderText() {
     if (!currentText) return;
     
@@ -1627,6 +1695,7 @@ function renderText() {
     if (!currentContent) currentContent = [];
     
     const hasArabic = currentContent.some(v => v.arabic);
+    const hasVerseHeaders = currentContent.some(v => v.is_header && parseVerseRef(v.verse_ref));
     const hasAudio = currentText.audio;
     
     // Build tabs/sections
@@ -1676,6 +1745,7 @@ function renderText() {
         <button class="toggle-btn ${showTransliteration ? 'active' : ''}" onclick="toggleColumn('transliteration')">Transliteration</button>
         <button class="toggle-btn ${showEnglish ? 'active' : ''}" onclick="toggleColumn('english')">English</button>
         ${hasArabic ? `<button class="toggle-btn ${showArabic ? 'active' : ''}" onclick="toggleColumn('arabic')">Arabic</button>` : ''}
+        ${hasVerseHeaders ? `<button class="toggle-btn ${showVerses ? 'active' : ''}" onclick="toggleVerses()" title="Show or hide the biblical verses">Verses</button>` : ''}
         ${hasComments ? `<button class="toggle-btn ${showComments ? 'active' : ''}" onclick="toggleColumn('comments')">KJLC Notes</button>` : ''}
         ${commentsModeSelect}
     `;
@@ -1781,6 +1851,9 @@ function renderText() {
         `;
     } else if (currentTab !== 'toc') {
         const verses = currentContent.map((v, i) => {
+            const passage = renderBiblePassage(v, i);
+            if (passage) return passage;
+            if (v.verse_only) return verseOnlyAnchor(v);
             if (v.figure === true && v.image) {
                 const captionHtml = v.caption ? `<figcaption>${formatText(v.caption)}</figcaption>` : '';
                 return `
@@ -1856,6 +1929,9 @@ function renderText() {
         if (commentsMode === 'panel' && showComments) {
             // Re-render verses without inline comments for panel mode
             const versesNoInline = currentContent.map((v, i) => {
+                const passage = renderBiblePassage(v, i);
+                if (passage) return passage;
+                if (v.verse_only) return verseOnlyAnchor(v);
                 if (v.figure === true && v.image) {
                     const captionHtml = v.caption ? `<figcaption>${formatText(v.caption)}</figcaption>` : '';
                     return `
@@ -1976,6 +2052,9 @@ function formatComments(text, boldTerms = false) {
     text = text.replace(/\{\{sc:([^}]+)\}\}/g, '<span class="fmt-sc">$1</span>');
     text = text.replace(/\{\{he:([^}]+)\}\}/g, '<span class="fmt-he" dir="rtl">$1</span>');
 
+    // A bold lead-in label (**What Aaron is saying:**) is styled like a defined term.
+    text = text.replace(/\*\*([^*]+)\*\*/g, '<span class="comment-term">$1</span>');
+
     // Only apply term highlighting for Liturgy and Commentary (poems, Torah commentary)
     // Books (Halakhah, Polemics, etc.) use scholarly footnotes that shouldn't be bolded
     if (boldTerms) {
@@ -2085,7 +2164,7 @@ function formatText(text, makeCitationsLinks = true) {
         
         // English citations
         text = text.replace(
-            /\b(Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|I+\s*Samuel|I+\s*Kings|Isaiah|Jeremiah|Ezekiel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Psalms?|Proverbs?|Job|Song\s*of\s*Songs?|Ruth|Lamentations|Ecclesiastes|Esther|Daniel|Ezra|Nehemiah|I+\s*Chronicles|Gen|Ex|Exod|Lev|Num|Deut|Josh|Judg|Isa|Jer|Ezek|Ps|Prov)\.?\s*(\d+)[:\.](\d+)(-\d+)?/gi,
+            /\b(Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|I+\s*Samuel|I+\s*Kings|Isaiah|Jeremiah|Ezekiel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Psalms?|Proverbs?|Job|Song\s*of\s*Songs?|Ruth|Lamentations|Ecclesiastes|Esther|Daniel|Ezra|Nehemiah|I+\s*Chronicles|Gen|Ex|Exod|Lev|Num|Deut|Josh|Judg|Isa|Jer|Ezek|Ps|Prov)\.?\s*(\d+)[:\.](\d+)([-–]\d+)?/gi,
             (match, book, chapter, verse) => {
                 const bookId = getBookId(book);
                 if (bookId) {
@@ -2807,8 +2886,8 @@ async function renderTanakhChapter() {
     const chapter = currentBook.chapters.find(c => c.chapter === currentChapter);
     if (!chapter) return;
     
-    // Load citations index for cross-references
-    await loadCitationsIndex();
+    // Load the citations index (cross-references) and the commentary index (comments on each verse)
+    await Promise.all([loadCitationsIndex(), loadVerseCommentsIndex()]);
     
     // Chapter navigation
     const totalChapters = currentBook.chapters.length;
@@ -2853,10 +2932,19 @@ async function renderTanakhChapter() {
     
     // Verses with cross-reference indicators
     // Layout: Hebrew (left) | verse number (center) | English (right)
+    const commentWorks = new Set();
     const versesHtml = chapter.verses.map(v => {
         const refKey = `${currentBook.id}:${currentChapter}:${v.verse}`;
         const refs = citationsIndex?.verse_refs?.[refKey] || [];
         const hasRefs = refs.length > 0;
+        const commentBlocks = verseCommentsIndex?.verses?.[refKey] || [];
+        const hasComments = commentBlocks.length > 0;
+        commentBlocks.forEach(b => commentWorks.add(commentaryWorkName(b.text_id)));
+        const commentCount = commentBlocks.reduce((n, b) => n + b.entries.length, 0);
+        const numberTitle = [
+            hasComments ? `${commentCount} comment${commentCount > 1 ? 's' : ''}` : '',
+            hasRefs ? `${refs.length} citation${refs.length > 1 ? 's' : ''}` : '',
+        ].filter(Boolean).join(', ');
         const verseHasAudio = !!(v.audio && v.timing);
         const playIconHtml = verseHasAudio
             ? `<span class="verse-play-icon" style="${clickToPlayMode ? '' : 'display:none'}" onclick="tanakhSeekToVerse(${v.verse}); event.stopPropagation();" title="Play from here">♪</span>`
@@ -2865,10 +2953,10 @@ async function renderTanakhChapter() {
             ? `data-audio="${v.audio}" data-start="${v.timing.start}" data-end="${v.timing.end}"`
             : '';
         return `
-            <div class="tanakh-verse ${hasRefs ? 'has-refs' : ''} ${verseHasAudio ? 'has-timing' : ''}" id="verse-${v.verse}" data-verse-num="${v.verse}" ${audioAttrs}>
+            <div class="tanakh-verse ${hasRefs ? 'has-refs' : ''} ${hasComments ? 'has-comments' : ''} ${verseHasAudio ? 'has-timing' : ''}" id="verse-${v.verse}" data-verse-num="${v.verse}" ${audioAttrs}>
                 ${playIconHtml}
                 <div class="verse-hebrew">${v.hebrew}</div>
-                <span class="verse-num" ${hasRefs ? `onclick="toggleVerseRefs('${refKey}', ${v.verse})" title="${refs.length} citation${refs.length > 1 ? 's' : ''}"` : ''}>${v.verse}${hasRefs ? '<span class="ref-indicator">*</span>' : ''}</span>
+                <span class="verse-num" ${hasRefs || hasComments ? `onclick="event.stopPropagation(); openVersePanel('${refKey}')" title="${numberTitle}"` : ''}>${v.verse}${hasRefs ? '<span class="ref-indicator">*</span>' : ''}</span>
                 <div class="verse-english">${v.english}</div>
             </div>
             ${hasRefs ? `<div class="verse-refs" id="refs-${v.verse}" style="display:none;"></div>` : ''}
@@ -2905,6 +2993,8 @@ async function renderTanakhChapter() {
             </div>
             
             ${audioToolbarHtml}
+            
+            ${commentWorks.size ? `<p class="verse-comments-hint">Verses with a ringed number have comments from ${[...commentWorks].join(' and ')}. Click the number to read them.</p>` : ''}
             
             <div class="tanakh-content">
                 ${versesHtml}
@@ -3267,13 +3357,14 @@ function closeSidePanel() {
         panel.classList.remove('open');
         setTimeout(() => panel.remove(), 300);
     }
+    document.querySelectorAll('.tanakh-verse.comments-open').forEach(el => el.classList.remove('comments-open'));
 }
 
-function showSidePanel(html) {
+function showSidePanel(html, extraClass = '') {
     closeSidePanel();
     
     const panel = document.createElement('div');
-    panel.className = 'side-panel';
+    panel.className = extraClass ? `side-panel ${extraClass}` : 'side-panel';
     panel.innerHTML = html;
     document.body.appendChild(panel);
     
@@ -3314,10 +3405,166 @@ async function showTanakhVerseRefs(bookId, chapter, verse) {
     return refs;
 }
 
-async function toggleVerseRefs(refKey, verseNum) {
+async function toggleVerseRefs(refKey) {
+    await openVersePanel(refKey);
+}
+
+// ========================================
+// VERSE COMMENTS (Tanakh reader side panel)
+// ========================================
+// data/verse-comments.json lists the commentary entries on each verse, in the catalog's
+// Commentary order: {"genesis:42:11": [{text_id, ref: "Gen 42:11–13", header: 16, entries: [17]}]}.
+// header is the index of the entry that heads the block (null when there is none).
+let verseCommentsIndex = null;
+const commentaryTextCache = new Map();
+let versePanelToken = 0;
+
+async function loadVerseCommentsIndex() {
+    if (verseCommentsIndex) return verseCommentsIndex;
+    try {
+        const response = await fetch('data/verse-comments.json');
+        verseCommentsIndex = response.ok ? await response.json() : { verses: {} };
+    } catch (e) {
+        verseCommentsIndex = { verses: {} };
+    }
+    return verseCommentsIndex;
+}
+
+function loadCommentaryText(textId) {
+    if (!commentaryTextCache.has(textId)) {
+        const request = fetch(`data/texts/${textId}.json`)
+            .then(r => (r.ok ? r.json() : null))
+            .catch(() => null)
+            .then(data => {
+                if (!data) commentaryTextCache.delete(textId);
+                return data;
+            });
+        commentaryTextCache.set(textId, request);
+    }
+    return commentaryTextCache.get(textId);
+}
+
+// The entries the reader shows on a text's Text tab (the indices in verse-comments.json).
+function textTabContent(data) {
+    return data.sections?.text ? (data.sections.text.content || []) : (data.content || []);
+}
+
+// A Commentary text's catalog entry and the Commentary page group it is listed under.
+function commentaryCatalogEntry(textId) {
+    for (const [group, texts] of Object.entries(catalog?.Commentary || {})) {
+        const text = texts.find(t => t.id === textId);
+        if (text) return { group, text };
+    }
+    return null;
+}
+
+// The Commentary page's group for a text ("Keter Torah by H. Aaron ben Elijah"), or its title
+// if it is ungrouped.
+function commentaryWorkName(textId) {
+    const found = commentaryCatalogEntry(textId);
+    if (!found) return textId;
+    return found.group === 'General' ? found.text.title_en : found.group;
+}
+
+function openCommentInContext(textId, index) {
+    closeSidePanel();
+    currentTab = 'text';
+    pendingReaderNavigation = { section: 'text', index };
+    showText(textId);
+}
+
+// Side panel for one verse: the verse, the comments on it (grouped by work), then the other
+// Karaite texts that cite it.
+async function openVersePanel(refKey) {
+    const blocks = verseCommentsIndex?.verses?.[refKey] || [];
     const refs = citationsIndex?.verse_refs?.[refKey] || [];
-    if (refs.length === 0) return;
-    
+    if (!blocks.length && !refs.length) return;
+    const token = ++versePanelToken;
+
+    const [bookId, chapterNum, verseNum] = refKey.split(':');
+    const sameBook = currentBook?.id === bookId;
+    const bookName = sameBook ? currentBook.title_en : bookId.charAt(0).toUpperCase() + bookId.slice(1);
+    const verse = sameBook
+        ? currentBook.chapters.find(c => c.chapter === +chapterNum)?.verses.find(v => v.verse === +verseNum)
+        : null;
+
+    const shown = new Set();
+    const works = [];
+    blocks.forEach(b => {
+        let work = works.find(w => w.textId === b.text_id);
+        if (!work) works.push(work = { textId: b.text_id, blocks: [] });
+        work.blocks.push(b);
+        if (b.header !== null && b.header !== undefined) shown.add(`${b.text_id}:${b.header}`);
+        b.entries.forEach(i => shown.add(`${b.text_id}:${i}`));
+    });
+
+    const worksHtml = await Promise.all(works.map(async work => {
+        const data = await loadCommentaryText(work.textId);
+        if (!data) return '';
+        const content = textTabContent(data);
+        const comments = work.blocks.map(b => {
+            const range = b.ref.split(' ').pop();
+            const refLabel = /[–-]/.test(range) ? `<div class="vc-ref">On ${bookName} ${range}</div>` : '';
+            return b.entries.map((index, n) => {
+                const entry = content[index];
+                if (!entry) return '';
+                const hebrew = showHebrew && entry.hebrew
+                    ? `<div class="vc-hebrew" dir="rtl">${formatText(entry.hebrew)}</div>` : '';
+                const english = (showEnglish || !showHebrew) && entry.english
+                    ? `<div class="vc-english">${formatText(entry.english)}</div>` : '';
+                const notes = showComments && entry.comments
+                    ? `<div class="vc-notes ${isHebrewText(entry.comments) ? 'rtl-comments' : ''}">${formatComments(entry.comments, true)}</div>` : '';
+                return `
+                    <div class="vc-comment">
+                        ${n === 0 ? refLabel : ''}
+                        ${hebrew}${english}${notes}
+                        <a href="#text/${work.textId}" class="citation-link-btn" onclick="openCommentInContext('${work.textId}', ${index}); return false;">View in context →</a>
+                    </div>
+                `;
+            }).join('');
+        }).join('');
+        const author = commentaryCatalogEntry(work.textId)?.text.author_en || data.author_en;
+        // The panel already names the book, so "Genesis - Keter Torah" shows as "Keter Torah" and
+        // "Commentary on Genesis" as "Commentary".
+        const workTitle = (data.title_en || '')
+            .replace(new RegExp(`^${bookName}\\s*[-–]\\s*|\\s+on\\s+${bookName}$`), '') || data.title_en;
+        return `
+            <div class="vc-work">
+                <div class="vc-work-title">${workTitle}${author ? ` <span class="vc-work-author">${author}</span>` : ''}</div>
+                ${comments}
+            </div>
+        `;
+    }));
+
+    const citedRefs = refs.filter(r => !shown.has(`${r.text_id}:${r.verse_index}`));
+    const citedHtml = citedRefs.length ? await citedInHtml(citedRefs) : '';
+    if (token !== versePanelToken) return;
+
+    const verseHtml = verse ? `
+        <div class="vc-verse">
+            ${showHebrew ? `<div class="vc-verse-hebrew" dir="rtl" lang="he">${verse.hebrew}</div>` : ''}
+            <div class="vc-verse-english">${verse.english}</div>
+        </div>
+    ` : '';
+    const commentsHtml = worksHtml.join('');
+    showSidePanel(`
+        <div class="panel-header">
+            <h3>${bookName} ${chapterNum}:${verseNum}</h3>
+            <button class="panel-close" onclick="closeSidePanel()">×</button>
+        </div>
+        <div class="panel-content">
+            ${verseHtml}
+            ${commentsHtml ? `<p class="vc-section-title">Comments on this verse</p>${commentsHtml}` : ''}
+            ${citedHtml}
+        </div>
+    `, 'verse-comments-panel');
+    if (sameBook && currentChapter === +chapterNum) {
+        document.querySelector(`.tanakh-verse[data-verse-num="${verseNum}"]`)?.classList.add('comments-open');
+    }
+}
+
+// "Cited in N Karaite texts": a preview of each passage that cites the verse.
+async function citedInHtml(refs) {
     // Group citations by text_id
     const grouped = {};
     refs.forEach(r => {
@@ -3333,17 +3580,12 @@ async function toggleVerseRefs(refKey, verseNum) {
         }
     });
     
-    // Parse verse reference for display
-    const [book, chapter, verse] = refKey.split(':');
-    const bookName = book.charAt(0).toUpperCase() + book.slice(1);
-    
     // Load previews for each text and each citation within
     const previewsHtml = await Promise.all(
         Object.entries(grouped).map(async ([textId, data]) => {
             let citationPreviews = [];
             try {
-                const response = await fetch(`data/texts/${textId}.json`);
-                const textData = await response.json();
+                const textData = await loadCommentaryText(textId);
                 const content = textData.content || textData.sections?.commentary?.content || [];
                 
                 // Get preview for each citation index
@@ -3388,21 +3630,12 @@ async function toggleVerseRefs(refKey, verseNum) {
         })
     );
     
-    // Build side panel content
-    const panelHtml = `
-        <div class="panel-header">
-            <h3>${bookName} ${chapter}:${verse}</h3>
-            <button class="panel-close" onclick="closeSidePanel()">×</button>
-        </div>
-        <div class="panel-content">
-            <p class="refs-header">Cited in ${Object.keys(grouped).length} Karaite text${Object.keys(grouped).length > 1 ? 's' : ''}:</p>
-            <div class="citations-list">
-                ${previewsHtml.join('')}
-            </div>
+    return `
+        <p class="vc-section-title">Cited in ${Object.keys(grouped).length} Karaite text${Object.keys(grouped).length > 1 ? 's' : ''}</p>
+        <div class="citations-list">
+            ${previewsHtml.join('')}
         </div>
     `;
-    
-    showSidePanel(panelHtml);
 }
 
 async function navigateToVerse(textId, verseIndex) {
