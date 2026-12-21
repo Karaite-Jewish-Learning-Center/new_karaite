@@ -1362,6 +1362,20 @@ sup.footnote-num {
 /* Formatting markers */
 .fmt-bold { font-weight: 600; }
 .fmt-italic { font-style: italic; }
+/* Transliteration marks ʿ and ʾ (wrapped by tightenTranslitMarks in app.js). Crimson Pro gives
+   them about a quarter em of side bearing; these margins leave about 0.03em on each side. The
+   font is pinned because the margins fit only its metrics, and italic has its own bearings. */
+.tr-mark { font-family: 'Crimson Pro', Georgia, serif; }
+.tr-ayin { margin: 0 -0.26em 0 -0.16em; }
+.tr-alef { margin: 0 -0.16em 0 -0.26em; }
+:is(em, i, .fmt-italic, .verse-transliteration, .text-figure figcaption, .bible-ref, .sms-verse,
+    .sms-complement, .sms-book-title, .glossary-translit, .ak-title, .ak-byline, .ak-cover-caption) .tr-ayin {
+    margin: 0 -0.17em 0 -0.24em;
+}
+:is(em, i, .fmt-italic, .verse-transliteration, .text-figure figcaption, .bible-ref, .sms-verse,
+    .sms-complement, .sms-book-title, .glossary-translit, .ak-title, .ak-byline, .ak-cover-caption) .tr-alef {
+    margin: 0 -0.09em 0 -0.32em;
+}
 .fmt-bible { color: var(--accent); }
 .fmt-header { 
     font-size: 1.3em; 

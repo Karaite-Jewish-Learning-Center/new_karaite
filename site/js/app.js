@@ -2041,6 +2041,18 @@ function renderText() {
 
 // Format comments/footnotes - keeps [n] as styled inline number instead of superscript
 // boldTerms: if true, highlights the term being defined (for Liturgy/Commentary)
+// Crimson Pro sets the transliteration marks ʿ (ayin) and ʾ (alef) with about a quarter em of
+// space on each side, so "Farʿoh" reads as "Far ʿ oh". These spans let style.css pull the
+// neighbouring letters in. Tags (and so attribute values) are skipped, and marks already
+// wrapped are left alone.
+function tightenTranslitMarks(html) {
+    return html.replace(
+        /(<span class="tr-mark [^"]*">[\u02BE\u02BF]<\/span>|<[^>]*>)|([\u02BE\u02BF])/g,
+        (match, kept, mark) => kept
+            || `<span class="tr-mark ${mark === '\u02BF' ? 'tr-ayin' : 'tr-alef'}">${mark}</span>`
+    );
+}
+
 function formatComments(text, boldTerms = false) {
     if (!text) return '';
     
@@ -2052,7 +2064,7 @@ function formatComments(text, boldTerms = false) {
     text = text.replace(/\{\{sc:([^}]+)\}\}/g, '<span class="fmt-sc">$1</span>');
     text = text.replace(/\{\{he:([^}]+)\}\}/g, '<span class="fmt-he" dir="rtl">$1</span>');
 
-    // A bold lead-in label (**What Aaron is saying:**) is styled like a defined term.
+    // A bold lead-in label (**What H. Aaron ben Elijah is Saying:**) is styled like a defined term.
     text = text.replace(/\*\*([^*]+)\*\*/g, '<span class="comment-term">$1</span>');
 
     // Only apply term highlighting for Liturgy and Commentary (poems, Torah commentary)
@@ -2101,7 +2113,7 @@ function formatComments(text, boldTerms = false) {
         }
     );
     
-    return text;
+    return tightenTranslitMarks(text);
 }
 
 // Format text with markers
@@ -2205,7 +2217,7 @@ function formatText(text, makeCitationsLinks = true) {
         );
     }
     
-    return text;
+    return tightenTranslitMarks(text);
 }
 
 // Convert Hebrew numerals to numbers
