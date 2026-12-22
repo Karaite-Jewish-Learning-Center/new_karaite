@@ -312,10 +312,10 @@ const TANAKH_BOOKS = [
     { id: 'deuteronomy', title_en: 'Deuteronomy', title_he: 'דברים', section: 'Torah' },
     { id: 'joshua', title_en: 'Joshua', title_he: 'יהושע', section: 'Prophets' },
     { id: 'judges', title_en: 'Judges', title_he: 'שופטים', section: 'Prophets' },
-    { id: '1-samuel', title_en: '1 Samuel', title_he: 'שמואל א', section: 'Prophets' },
-    { id: '2-samuel', title_en: '2 Samuel', title_he: 'שמואל ב', section: 'Prophets' },
-    { id: '1-kings', title_en: '1 Kings', title_he: 'מלכים א', section: 'Prophets' },
-    { id: '2-kings', title_en: '2 Kings', title_he: 'מלכים ב', section: 'Prophets' },
+    { id: 'i-samuel', title_en: '1 Samuel', title_he: 'שמואל א', section: 'Prophets' },
+    { id: 'ii-samuel', title_en: '2 Samuel', title_he: 'שמואל ב', section: 'Prophets' },
+    { id: 'i-kings', title_en: '1 Kings', title_he: 'מלכים א', section: 'Prophets' },
+    { id: 'ii-kings', title_en: '2 Kings', title_he: 'מלכים ב', section: 'Prophets' },
     { id: 'isaiah', title_en: 'Isaiah', title_he: 'ישעיהו', section: 'Prophets' },
     { id: 'jeremiah', title_en: 'Jeremiah', title_he: 'ירמיהו', section: 'Prophets' },
     { id: 'ezekiel', title_en: 'Ezekiel', title_he: 'יחזקאל', section: 'Prophets' },
@@ -342,8 +342,8 @@ const TANAKH_BOOKS = [
     { id: 'daniel', title_en: 'Daniel', title_he: 'דניאל', section: 'Writings' },
     { id: 'ezra', title_en: 'Ezra', title_he: 'עזרא', section: 'Writings' },
     { id: 'nehemiah', title_en: 'Nehemiah', title_he: 'נחמיה', section: 'Writings' },
-    { id: '1-chronicles', title_en: '1 Chronicles', title_he: 'דברי הימים א', section: 'Writings' },
-    { id: '2-chronicles', title_en: '2 Chronicles', title_he: 'דברי הימים ב', section: 'Writings' },
+    { id: 'i-chronicles', title_en: '1 Chronicles', title_he: 'דברי הימים א', section: 'Writings' },
+    { id: 'ii-chronicles', title_en: '2 Chronicles', title_he: 'דברי הימים ב', section: 'Writings' },
 ];
 
 // Collect every english/hebrew string from a text file regardless of layout
@@ -2279,6 +2279,7 @@ function getHebrewBookId(hebrewName) {
         'משלי': 'proverbs',
         'איוב': 'job',
         'שיר השירים': 'song-of-songs',
+        'שה״ש': 'song-of-songs',
         'רות': 'ruth',
         'איכה': 'lamentations',
         'קהלת': 'ecclesiastes',
@@ -2287,7 +2288,9 @@ function getHebrewBookId(hebrewName) {
         'עזרא': 'ezra',
         'נחמיה': 'nehemiah',
         'דברי הימים א': 'i-chronicles',
-        'דברי הימים ב': 'ii-chronicles'
+        'דברי הימים ב': 'ii-chronicles',
+        'ד״ה א': 'i-chronicles',
+        'ד״ה ב': 'ii-chronicles'
     };
     
     // Try direct match first
