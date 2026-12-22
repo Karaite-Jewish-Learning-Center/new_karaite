@@ -1034,6 +1034,42 @@ main {
     line-height: 1.7;
 }
 
+/* Poem lines: line number at the right of the English, literal version beneath it */
+.verse:has(.verse-line-num) {
+    align-items: baseline;
+}
+
+.verse-line-num {
+    float: right;
+    margin-left: var(--space-md);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    /* the height of an English line, so that the number sits on the English baseline */
+    line-height: calc(1.05rem * 1.7);
+    font-variant-numeric: tabular-nums;
+    color: var(--text-muted);
+    user-select: none;
+}
+
+.verse-literal {
+    display: block;
+    margin-top: 0.3em;
+    font-size: 0.9em;
+    line-height: 1.55;
+    color: var(--text-secondary);
+}
+
+/* {{heb:...}}: inline-block rather than block, so the <br><br> after it leaves one blank line, as after other notes */
+.fmt-he-block {
+    display: inline-block;
+    width: 100%;
+    margin-top: 0.3em;
+    font-family: var(--font-hebrew);
+    font-size: 1.1em;
+    line-height: 1.7;
+    text-align: right;
+}
+
 .verse-comments {
     font-size: 0.9rem;
     color: var(--text-muted);

@@ -109,8 +109,11 @@ Article objects live under `sections.text.articles`, each with `section_id`, `is
 - `{{hN:text}}` → `<div class="fmt-heading fmt-heading-hN">text</div>`
 - `{{sc:text}}` → `<span class="fmt-sc">text</span>` (small caps)
 - `{{he:text}}` → `<span class="fmt-he" dir="rtl">text</span>` (inline Hebrew snippet in an English body)
+- `{{heb:text}}` → `<span class="fmt-he-block" lang="he" dir="rtl">text</span>` (a paragraph of Hebrew inside an English note, on its own line; Sefer Milhamot uses it for Davidson's Hebrew notes)
 
 Entries in a text JSON's `content` array can also opt into a linear figure by setting `{"figure": true, "image": "...", "caption": "...", "english_only": true}`; the reader emits a `<figure class="text-figure">` with lazy-loaded image and optional caption. Used by the Crimean Karaites monograph.
+
+Entries of a poem can carry `line_number` (shown at the right of the English) and `english_literal` (a literal version set beneath the English in smaller type). Used by Sefer Milhamot.
 
 Use these instead of raw HTML when writing new converters. If you need a new marker, add it to both `formatText()` and the appropriate `.fmt-*` CSS class.
 

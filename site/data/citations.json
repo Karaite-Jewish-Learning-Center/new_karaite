@@ -208029,10 +208029,90 @@
     "sefer-milhamot": [
       {
         "book": "proverbs",
-        "chapter": 5,
+        "chapter": 8,
         "verse": 4,
-        "raw": "משלי ה, ד",
+        "raw": "Prov. 8:4",
         "verse_index": 2,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 8,
+        "verse": 4,
+        "raw": "Prov. 8:4",
+        "verse_index": 2,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 8,
+        "verse": 1,
+        "raw": "Prov. 8:1",
+        "verse_index": 2,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 8,
+        "verse": 4,
+        "raw": "משלי ח, ד",
+        "verse_index": 2,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 28,
+        "verse": 9,
+        "raw": "Exod. 28:9",
+        "verse_index": 4,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 28,
+        "verse": 18,
+        "raw": "Exod. 28:18",
+        "verse_index": 4,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 28,
+        "verse": 29,
+        "raw": "Exod. 28:29",
+        "verse_index": 4,
+        "field": "comments"
+      },
+      {
+        "book": "job",
+        "chapter": 31,
+        "verse": 36,
+        "raw": "Job 31:36",
+        "verse_index": 4,
+        "field": "comments"
+      },
+      {
+        "book": "ezekiel",
+        "chapter": 16,
+        "verse": 10,
+        "raw": "Ezek. 16:10",
+        "verse_index": 4,
+        "field": "comments"
+      },
+      {
+        "book": "job",
+        "chapter": 31,
+        "verse": 36,
+        "raw": "Job 31:36",
+        "verse_index": 5,
+        "field": "comments"
+      },
+      {
+        "book": "ezekiel",
+        "chapter": 16,
+        "verse": 10,
+        "raw": "Ezek. 16:10",
+        "verse_index": 5,
         "field": "comments"
       },
       {
@@ -208055,16 +208135,168 @@
         "book": "ecclesiastes",
         "chapter": 7,
         "verse": 15,
+        "raw": "Eccl. 7:15",
+        "verse_index": 6,
+        "field": "comments"
+      },
+      {
+        "book": "ecclesiastes",
+        "chapter": 7,
+        "verse": 15,
+        "raw": "Eccl. 7:15",
+        "verse_index": 6,
+        "field": "comments"
+      },
+      {
+        "book": "ecclesiastes",
+        "chapter": 7,
+        "verse": 15,
         "raw": "קהלת ז, טו",
         "verse_index": 6,
+        "field": "comments"
+      },
+      {
+        "book": "leviticus",
+        "chapter": 10,
+        "verse": 16,
+        "raw": "Lev. 10:16",
+        "verse_index": 7,
+        "field": "comments"
+      },
+      {
+        "book": "genesis",
+        "chapter": 27,
+        "verse": 33,
+        "raw": "Gen. 27:33",
+        "verse_index": 7,
+        "field": "comments"
+      },
+      {
+        "book": "ezra",
+        "chapter": 7,
+        "verse": 10,
+        "raw": "Ezra 7:10",
+        "verse_index": 8,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 62,
+        "verse": 10,
+        "raw": "Isa. 62:10",
+        "verse_index": 9,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 57,
+        "verse": 14,
+        "raw": "Isa. 57:14",
+        "verse_index": 9,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 2,
+        "verse": 22,
+        "raw": "Exod. 2:22",
+        "verse_index": 10,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 8,
+        "verse": 14,
+        "raw": "Prov. 8:14",
+        "verse_index": 11,
         "field": "comments"
       },
       {
         "book": "i-chronicles",
         "chapter": 4,
         "verse": 18,
-        "raw": "דברי הימים א ד, יח",
+        "raw": "1 Chr. 4:18",
         "verse_index": 12,
+        "field": "comments"
+      },
+      {
+        "book": "i-chronicles",
+        "chapter": 4,
+        "verse": 18,
+        "raw": "1 Chr. 4:18",
+        "verse_index": 12,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 28,
+        "verse": 7,
+        "raw": "Isa. 28:7",
+        "verse_index": 13,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 28,
+        "verse": 7,
+        "raw": "Isa. 28:7",
+        "verse_index": 13,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 17,
+        "verse": 18,
+        "raw": "Prov. 17:18",
+        "verse_index": 13,
+        "field": "comments"
+      },
+      {
+        "book": "lamentations",
+        "chapter": 2,
+        "verse": 4,
+        "raw": "Lam. 2:4",
+        "verse_index": 14,
+        "field": "comments"
+      },
+      {
+        "book": "lamentations",
+        "chapter": 2,
+        "verse": 4,
+        "raw": "Lam. 2:4",
+        "verse_index": 14,
+        "field": "comments"
+      },
+      {
+        "book": "ezekiel",
+        "chapter": 9,
+        "verse": 2,
+        "raw": "Ezek. 9:2",
+        "verse_index": 14,
+        "field": "comments"
+      },
+      {
+        "book": "numbers",
+        "chapter": 14,
+        "verse": 27,
+        "raw": "Num. 14:27",
+        "verse_index": 14,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 16,
+        "verse": 7,
+        "raw": "Exod. 16:7",
+        "verse_index": 14,
+        "field": "comments"
+      },
+      {
+        "book": "numbers",
+        "chapter": 17,
+        "verse": 20,
+        "raw": "Num. 17:20",
+        "verse_index": 14,
         "field": "comments"
       },
       {
@@ -208079,8 +208311,88 @@
         "book": "lamentations",
         "chapter": 3,
         "verse": 9,
+        "raw": "Lam. 3:9",
+        "verse_index": 16,
+        "field": "comments"
+      },
+      {
+        "book": "lamentations",
+        "chapter": 3,
+        "verse": 36,
+        "raw": "Lam. 3:36",
+        "verse_index": 16,
+        "field": "comments"
+      },
+      {
+        "book": "lamentations",
+        "chapter": 2,
+        "verse": 14,
+        "raw": "Lam. 2:14",
+        "verse_index": 16,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 40,
+        "verse": 14,
+        "raw": "Isa. 40:14",
+        "verse_index": 16,
+        "field": "comments"
+      },
+      {
+        "book": "lamentations",
+        "chapter": 3,
+        "verse": 9,
+        "raw": "Lam. 3:9",
+        "verse_index": 17,
+        "field": "comments"
+      },
+      {
+        "book": "lamentations",
+        "chapter": 3,
+        "verse": 9,
         "raw": "איכה ג, ט",
         "verse_index": 17,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 8,
+        "verse": 20,
+        "raw": "Isa. 8:20",
+        "verse_index": 21,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 8,
+        "verse": 20,
+        "raw": "Isa. 8:20",
+        "verse_index": 21,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 2,
+        "verse": 12,
+        "raw": "Ps. 2:12",
+        "verse_index": 23,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 26,
+        "verse": 24,
+        "raw": "Exod. 26:24",
+        "verse_index": 24,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 26,
+        "verse": 24,
+        "raw": "Exod. 26:24",
+        "verse_index": 24,
         "field": "comments"
       },
       {
@@ -208094,18 +208406,170 @@
       {
         "book": "genesis",
         "chapter": 25,
-        "verse": 15,
-        "raw": "בראשית כה, טו",
+        "verse": 14,
+        "raw": "Gen. 25:14",
         "verse_index": 25,
         "field": "comments"
       },
       {
-        "book": "ruth",
-        "chapter": 8,
-        "verse": 2,
-        "raw": "רות חרת ב",
+        "book": "genesis",
+        "chapter": 10,
+        "verse": 21,
+        "raw": "Gen. 10:21",
+        "verse_index": 25,
+        "field": "comments"
+      },
+      {
+        "book": "genesis",
+        "chapter": 25,
+        "verse": 14,
+        "raw": "Gen. 25:14",
+        "verse_index": 25,
+        "field": "comments"
+      },
+      {
+        "book": "genesis",
+        "chapter": 25,
+        "verse": 14,
+        "raw": "בראשית כה, יד",
+        "verse_index": 25,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 119,
+        "verse": 50,
+        "raw": "Ps. 119:50",
+        "verse_index": 26,
+        "field": "comments"
+      },
+      {
+        "book": "ezekiel",
+        "chapter": 14,
+        "verse": 11,
+        "raw": "Ezek. 14:11",
+        "verse_index": 29,
+        "field": "comments"
+      },
+      {
+        "book": "ezekiel",
+        "chapter": 14,
+        "verse": 9,
+        "raw": "Ezek. 14:9",
+        "verse_index": 29,
+        "field": "comments"
+      },
+      {
+        "book": "jeremiah",
+        "chapter": 20,
+        "verse": 7,
+        "raw": "Jer. 20:7",
         "verse_index": 30,
-        "field": "hebrew"
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 32,
+        "verse": 16,
+        "raw": "Exod. 32:16",
+        "verse_index": 30,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 33,
+        "verse": 10,
+        "raw": "Deut. 33:10",
+        "verse_index": 30,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 24,
+        "verse": 12,
+        "raw": "Exod. 24:12",
+        "verse_index": 30,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 24,
+        "verse": 12,
+        "raw": "Exod. 24:12",
+        "verse_index": 30,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 5,
+        "verse": 28,
+        "raw": "Deut. 5:28",
+        "verse_index": 30,
+        "field": "comments"
+      },
+      {
+        "book": "exodus",
+        "chapter": 24,
+        "verse": 12,
+        "raw": "Exod. 24:12",
+        "verse_index": 30,
+        "field": "comments"
+      },
+      {
+        "book": "genesis",
+        "chapter": 21,
+        "verse": 7,
+        "raw": "Gen. 21:7",
+        "verse_index": 31,
+        "field": "comments"
+      },
+      {
+        "book": "leviticus",
+        "chapter": 5,
+        "verse": 4,
+        "raw": "Lev. 5:4",
+        "verse_index": 31,
+        "field": "comments"
+      },
+      {
+        "book": "leviticus",
+        "chapter": 5,
+        "verse": 4,
+        "raw": "Lev. 5:4",
+        "verse_index": 31,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 106,
+        "verse": 33,
+        "raw": "Ps. 106:33",
+        "verse_index": 31,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 12,
+        "verse": 18,
+        "raw": "Prov. 12:18",
+        "verse_index": 31,
+        "field": "comments"
+      },
+      {
+        "book": "numbers",
+        "chapter": 30,
+        "verse": 7,
+        "raw": "Num. 30:7",
+        "verse_index": 31,
+        "field": "comments"
+      },
+      {
+        "book": "genesis",
+        "chapter": 21,
+        "verse": 7,
+        "raw": "Gen. 21:7",
+        "verse_index": 31,
+        "field": "comments"
       },
       {
         "book": "genesis",
@@ -208127,17 +208591,65 @@
         "book": "psalms",
         "chapter": 132,
         "verse": 13,
+        "raw": "Ps. 132:13",
+        "verse_index": 32,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 132,
+        "verse": 13,
         "raw": "תהלים קלב, יג",
         "verse_index": 32,
         "field": "comments"
       },
       {
-        "book": "ecclesiastes",
-        "chapter": 77,
-        "verse": 100,
-        "raw": "קהלת זרע תמימים",
+        "book": "jeremiah",
+        "chapter": 2,
+        "verse": 22,
+        "raw": "Jer. 2:22",
+        "verse_index": 35,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 33,
+        "verse": 4,
+        "raw": "Deut. 33:4",
         "verse_index": 37,
-        "field": "hebrew"
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 33,
+        "verse": 2,
+        "raw": "Deut. 33:2",
+        "verse_index": 37,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 33,
+        "verse": 10,
+        "raw": "Deut. 33:10",
+        "verse_index": 37,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 1,
+        "verse": 25,
+        "raw": "Isa. 1:25",
+        "verse_index": 39,
+        "field": "comments"
+      },
+      {
+        "book": "genesis",
+        "chapter": 44,
+        "verse": 21,
+        "raw": "Gen. 44:21",
+        "verse_index": 39,
+        "field": "comments"
       },
       {
         "book": "genesis",
@@ -208145,6 +208657,38 @@
         "verse": 21,
         "raw": "בראשית מד, כא",
         "verse_index": 39,
+        "field": "comments"
+      },
+      {
+        "book": "ezekiel",
+        "chapter": 13,
+        "verse": 10,
+        "raw": "Ezek. 13:10",
+        "verse_index": 41,
+        "field": "comments"
+      },
+      {
+        "book": "habakkuk",
+        "chapter": 3,
+        "verse": 4,
+        "raw": "Hab. 3:4",
+        "verse_index": 42,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 86,
+        "verse": 14,
+        "raw": "Ps. 86:14",
+        "verse_index": 43,
+        "field": "comments"
+      },
+      {
+        "book": "habakkuk",
+        "chapter": 3,
+        "verse": 4,
+        "raw": "Hab. 3:4",
+        "verse_index": 43,
         "field": "comments"
       },
       {
@@ -208167,8 +208711,48 @@
         "book": "ii-kings",
         "chapter": 7,
         "verse": 9,
+        "raw": "2 Kgs. 7:9",
+        "verse_index": 45,
+        "field": "comments"
+      },
+      {
+        "book": "ii-kings",
+        "chapter": 7,
+        "verse": 9,
+        "raw": "2 Kgs. 7:9",
+        "verse_index": 45,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 40,
+        "verse": 9,
+        "raw": "Isa. 40:9",
+        "verse_index": 45,
+        "field": "comments"
+      },
+      {
+        "book": "ii-kings",
+        "chapter": 7,
+        "verse": 9,
         "raw": "מלכים ב ז, ט",
         "verse_index": 45,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 4,
+        "verse": 2,
+        "raw": "Deut. 4:2",
+        "verse_index": 46,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 33,
+        "verse": 2,
+        "raw": "Deut. 33:2",
+        "verse_index": 47,
         "field": "comments"
       },
       {
@@ -208177,6 +208761,46 @@
         "verse": 2,
         "raw": "דברים לג, ב",
         "verse_index": 47,
+        "field": "comments"
+      },
+      {
+        "book": "song-of-songs",
+        "chapter": 2,
+        "verse": 2,
+        "raw": "Song 2:2",
+        "verse_index": 48,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 60,
+        "verse": 1,
+        "raw": "Ps. 60:1",
+        "verse_index": 48,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 80,
+        "verse": 1,
+        "raw": "Ps. 80:1",
+        "verse_index": 48,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 24,
+        "verse": 5,
+        "raw": "Isa. 24:5",
+        "verse_index": 50,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 55,
+        "verse": 10,
+        "raw": "Ps. 55:10",
+        "verse_index": 51,
         "field": "comments"
       },
       {
@@ -208189,6 +208813,46 @@
       },
       {
         "book": "deuteronomy",
+        "chapter": 33,
+        "verse": 27,
+        "raw": "Deut. 33:27",
+        "verse_index": 56,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 26,
+        "verse": 15,
+        "raw": "Deut. 26:15",
+        "verse_index": 56,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 34,
+        "verse": 11,
+        "raw": "Deut. 34:11",
+        "verse_index": 56,
+        "field": "comments"
+      },
+      {
+        "book": "psalms",
+        "chapter": 3,
+        "verse": 3,
+        "raw": "Ps. 3:3",
+        "verse_index": 58,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
+        "chapter": 32,
+        "verse": 27,
+        "raw": "Deut. 32:27",
+        "verse_index": 59,
+        "field": "comments"
+      },
+      {
+        "book": "deuteronomy",
         "chapter": 32,
         "verse": 27,
         "raw": "דברים לב, כז",
@@ -208196,2139 +208860,131 @@
         "field": "comments"
       },
       {
+        "book": "psalms",
+        "chapter": 19,
+        "verse": 8,
+        "raw": "Ps. 19:8",
+        "verse_index": 63,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 43,
+        "verse": 9,
+        "raw": "Isa. 43:9",
+        "verse_index": 64,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 43,
+        "verse": 10,
+        "raw": "Isa. 43:10",
+        "verse_index": 64,
+        "field": "comments"
+      },
+      {
         "book": "exodus",
         "chapter": 1,
         "verse": 11,
-        "raw": "שמות א, יא",
+        "raw": "Exod. 1:11",
         "verse_index": 65,
         "field": "comments"
       },
       {
-        "book": "deuteronomy",
-        "chapter": 18,
-        "verse": 28,
-        "raw": "דברים ואותה כתבו",
-        "verse_index": 82,
-        "field": "hebrew"
-      },
-      {
-        "book": "ruth",
-        "chapter": 15,
-        "verse": 28,
-        "raw": "רות שתיהן כתבו",
-        "verse_index": 86,
-        "field": "hebrew"
-      },
-      {
-        "book": "numbers",
-        "chapter": 23,
-        "verse": 9,
-        "raw": "במדבר כג, ט",
-        "verse_index": 102,
+        "book": "exodus",
+        "chapter": 1,
+        "verse": 11,
+        "raw": "Exod. 1:11",
+        "verse_index": 65,
         "field": "comments"
       },
       {
         "book": "psalms",
-        "chapter": 119,
-        "verse": 96,
-        "raw": "תהלים קיט, צו",
-        "verse_index": 103,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 3,
-        "verse": 9,
-        "raw": "תהלים ג, ט",
-        "verse_index": 106,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 16,
-        "verse": 1,
-        "raw": "משלי טז, א",
-        "verse_index": 114,
+        "chapter": 31,
+        "verse": 19,
+        "raw": "Ps. 31:19",
+        "verse_index": 65,
         "field": "comments"
       },
       {
         "book": "exodus",
-        "chapter": 144,
-        "verse": 52,
-        "raw": "שמות נרדפים בכל",
-        "verse_index": 137,
+        "chapter": 1,
+        "verse": 10,
+        "raw": "שמות א, י",
+        "verse_index": 65,
         "field": "comments"
       },
       {
-        "book": "psalms",
-        "chapter": 119,
-        "verse": 70,
-        "raw": "תהלים קיט, ע",
-        "verse_index": 143,
+        "book": "exodus",
+        "chapter": 34,
+        "verse": 27,
+        "raw": "Exod. 34:27",
+        "verse_index": 66,
         "field": "comments"
       },
       {
         "book": "psalms",
         "chapter": 119,
         "verse": 126,
-        "raw": "תהלים קיט, קכו",
-        "verse_index": 148,
+        "raw": "Ps. 119:126",
+        "verse_index": 66,
+        "field": "comments"
+      },
+      {
+        "book": "isaiah",
+        "chapter": 30,
+        "verse": 8,
+        "raw": "Isa. 30:8",
+        "verse_index": 78,
         "field": "comments"
       },
       {
         "book": "job",
-        "chapter": 33,
-        "verse": 33,
-        "raw": "איוב לג, לג",
-        "verse_index": 163,
+        "chapter": 19,
+        "verse": 23,
+        "raw": "Job 19:23",
+        "verse_index": 78,
+        "field": "comments"
+      },
+      {
+        "book": "joshua",
+        "chapter": 1,
+        "verse": 8,
+        "raw": "Josh. 1:8",
+        "verse_index": 80,
+        "field": "comments"
+      },
+      {
+        "book": "proverbs",
+        "chapter": 25,
+        "verse": 1,
+        "raw": "Prov. 25:1",
+        "verse_index": 83,
         "field": "comments"
       },
       {
         "book": "psalms",
         "chapter": 19,
-        "verse": 8,
-        "raw": "תהלים יט, ח",
-        "verse_index": 165,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 178,
-        "verse": 75,
-        "raw": "דברים נחלפים למה",
-        "verse_index": 176,
-        "field": "hebrew"
-      },
-      {
-        "book": "daniel",
-        "chapter": 10,
-        "verse": 7,
-        "raw": "דניאל י, ז",
-        "verse_index": 180,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 30,
-        "verse": 14,
-        "raw": "איוב ל, יד",
-        "verse_index": 181,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 9,
-        "verse": 32,
-        "raw": "איוב ט, לב",
-        "verse_index": 182,
-        "field": "comments"
-      },
-      {
-        "book": "judges",
-        "chapter": 9,
-        "verse": 24,
-        "raw": "שופטים ט, כד",
-        "verse_index": 183,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 25,
-        "verse": 5,
-        "raw": "במדבר כה, ה",
-        "verse_index": 186,
-        "field": "comments"
-      },
-      {
-        "book": "i-samuel",
-        "chapter": 6,
-        "verse": 12,
-        "raw": "שמואל א ו, יב",
-        "verse_index": 188,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 17,
         "verse": 15,
-        "raw": "משלי יז, טו",
-        "verse_index": 191,
+        "raw": "Ps. 19:15",
+        "verse_index": 83,
         "field": "comments"
       },
       {
         "book": "deuteronomy",
-        "chapter": 12,
-        "verse": 42,
-        "raw": "דברים זה לזה",
-        "verse_index": 202,
-        "field": "hebrew"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 20,
-        "verse": 78,
-        "raw": "דברים היה עבור",
-        "verse_index": 215,
-        "field": "hebrew"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 21,
-        "verse": 88,
-        "raw": "דברים היו עוברים",
-        "verse_index": 216,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 20,
-        "verse": 78,
-        "raw": "דברים היה עבור",
-        "verse_index": 216,
-        "field": "comments"
-      },
-      {
-        "book": "joshua",
-        "chapter": 78,
-        "verse": 94,
-        "raw": "יהושע אונייא תלמידי",
-        "verse_index": 216,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 34,
-        "verse": 24,
-        "raw": "שמות לד, כד",
-        "verse_index": 219,
-        "field": "comments"
-      },
-      {
-        "book": "i-samuel",
-        "chapter": 2,
-        "verse": 7,
-        "raw": "שמואל א ב, ז",
-        "verse_index": 220,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 6,
-        "verse": 19,
-        "raw": "איוב ו, יט",
-        "verse_index": 225,
-        "field": "comments"
-      },
-      {
-        "book": "i-samuel",
-        "chapter": 30,
-        "verse": 6,
-        "raw": "שמואל א ל, ו",
-        "verse_index": 231,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 18,
-        "verse": 18,
-        "raw": "משלי יח, יח",
-        "verse_index": 231,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 11,
-        "verse": 35,
-        "raw": "רות שאין להן",
-        "verse_index": 231,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 110,
-        "verse": 208,
-        "raw": "דברים שקרים תחקק",
-        "verse_index": 233,
-        "field": "hebrew"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 32,
-        "raw": "ויקרא יא, לב",
-        "verse_index": 247,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 11,
-        "verse": 64,
-        "raw": "דניאל איש חמודות",
-        "verse_index": 255,
-        "field": "hebrew"
-      },
-      {
-        "book": "daniel",
-        "chapter": 6,
-        "verse": 11,
-        "raw": "דניאל ו, יא",
-        "verse_index": 255,
-        "field": "comments"
-      },
-      {
-        "book": "malachi",
-        "chapter": 3,
-        "verse": 21,
-        "raw": "מלאכי ג, כא",
-        "verse_index": 257,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 5,
-        "verse": 4,
-        "raw": "שמות ה, ד",
-        "verse_index": 259,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 73,
-        "verse": 56,
-        "raw": "רות נביאים וכל",
-        "verse_index": 270,
-        "field": "hebrew"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 41,
-        "verse": 66,
-        "raw": "דברים האלה, כמו",
-        "verse_index": 271,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 33,
-        "verse": 4,
-        "raw": "תהלים לג, ד",
-        "verse_index": 277,
-        "field": "comments"
-      },
-      {
-        "book": "lamentations",
-        "chapter": 2,
-        "verse": 19,
-        "raw": "איכה ב, יט",
-        "verse_index": 287,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 25,
-        "verse": 23,
-        "raw": "משלי כה, כג",
-        "verse_index": 289,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 119,
-        "verse": 54,
-        "raw": "עזרא ונחמיה, מבואה",
-        "verse_index": 294,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 140,
-        "verse": 9,
-        "raw": "עזרא בחלק אחר",
-        "verse_index": 294,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 7,
-        "verse": 246,
-        "raw": "עזרא ז, פסוק",
-        "verse_index": 296,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 7,
-        "verse": 9,
-        "raw": "עזרא ז, ט",
-        "verse_index": 296,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 7,
-        "verse": 12,
-        "raw": "דניאל ז, יב",
-        "verse_index": 300,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 3,
-        "verse": 7,
-        "raw": "עזרא ג, ז",
-        "verse_index": 301,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 7,
-        "verse": 9,
-        "raw": "עזרא ז, ט",
-        "verse_index": 306,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 66,
-        "verse": 14,
-        "raw": "תהלים סו, יד",
-        "verse_index": 316,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 8,
-        "verse": 31,
-        "raw": "עזרא ח, לא",
-        "verse_index": 324,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 29,
-        "verse": 17,
-        "raw": "איוב כט, יז",
-        "verse_index": 326,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 59,
-        "verse": 13,
-        "raw": "תהלים נט, יג",
-        "verse_index": 333,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 59,
-        "verse": 14,
-        "raw": "תהלים, נט, יד",
-        "verse_index": 334,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 8,
-        "verse": 31,
-        "raw": "עזרא ח, לא",
-        "verse_index": 345,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 8,
-        "verse": 33,
-        "raw": "עזרא ח, לג",
-        "verse_index": 349,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 7,
-        "verse": 9,
-        "raw": "עזרא ז, ט",
-        "verse_index": 349,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 42,
-        "verse": 2,
-        "raw": "תהלים מב, ב",
-        "verse_index": 356,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 18,
-        "verse": 74,
-        "raw": "דברים בחבור עדתם",
-        "verse_index": 363,
-        "field": "hebrew"
-      },
-      {
-        "book": "job",
-        "chapter": 16,
-        "verse": 4,
-        "raw": "איוב טז, ד",
-        "verse_index": 366,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 84,
-        "verse": 4,
-        "raw": "תהלים פד, ד",
-        "verse_index": 370,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 91,
-        "verse": 1,
-        "raw": "תהלים צא, א",
-        "verse_index": 370,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 39,
-        "verse": 42,
-        "raw": "רות והדחיות האלו",
-        "verse_index": 382,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 16,
-        "verse": 83,
-        "raw": "רות חשבון העבור",
-        "verse_index": 382,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 4,
-        "verse": 11,
-        "raw": "דניאל ד, יא",
-        "verse_index": 383,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 18,
-        "verse": 8,
-        "raw": "תהלים יח, ח",
-        "verse_index": 391,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 9,
-        "verse": 3,
-        "raw": "שמות ט, ג",
-        "verse_index": 416,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 27,
-        "verse": 32,
-        "raw": "יחזקאל כז, לב",
-        "verse_index": 423,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 147,
-        "verse": 7,
-        "raw": "תהלים קמז, ז",
-        "verse_index": 429,
-        "field": "comments"
-      },
-      {
-        "book": "nahum",
-        "chapter": 2,
-        "verse": 13,
-        "raw": "נחום ב, יג",
-        "verse_index": 454,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 15,
-        "verse": 10,
-        "raw": "שמות טו, י",
-        "verse_index": 456,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 41,
-        "verse": 21,
-        "raw": "איוב מא, כא",
-        "verse_index": 458,
-        "field": "comments"
-      },
-      {
-        "book": "ecclesiastes",
-        "chapter": 116,
-        "verse": 20,
-        "raw": "קהלת הקראים כ",
-        "verse_index": 460,
-        "field": "hebrew"
-      },
-      {
-        "book": "job",
-        "chapter": 20,
-        "verse": 26,
-        "raw": "איוב כ, כו",
-        "verse_index": 462,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 30,
-        "verse": 7,
-        "raw": "איוב ל, ז",
-        "verse_index": 463,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 11,
-        "verse": 20,
-        "raw": "איוב יא, כ",
-        "verse_index": 464,
-        "field": "comments"
-      },
-      {
-        "book": "obadiah",
-        "chapter": 1,
-        "verse": 4,
-        "raw": "עובדיה א, ד",
-        "verse_index": 488,
-        "field": "comments"
-      },
-      {
-        "book": "job",
         "chapter": 32,
-        "verse": 21,
-        "raw": "איוב לב, כא",
-        "verse_index": 490,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 30,
-        "verse": 10,
-        "raw": "דברים של שבח",
-        "verse_index": 494,
-        "field": "comments"
-      },
-      {
-        "book": "hosea",
-        "chapter": 10,
-        "verse": 5,
-        "raw": "הושע י, ה",
-        "verse_index": 502,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 16,
-        "verse": 27,
-        "raw": "משלי טז, כז",
-        "verse_index": 512,
-        "field": "comments"
-      },
-      {
-        "book": "habakkuk",
-        "chapter": 3,
-        "verse": 16,
-        "raw": "חבקוק ג, טז",
-        "verse_index": 512,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 7,
-        "verse": 10,
-        "raw": "ויקרא רבה ריש",
-        "verse_index": 527,
-        "field": "comments"
-      },
-      {
-        "book": "nahum",
-        "chapter": 3,
-        "verse": 18,
-        "raw": "נחום ג, יח",
-        "verse_index": 532,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 33,
-        "verse": 3,
-        "raw": "דברים לג, ג",
-        "verse_index": 533,
-        "field": "comments"
-      },
-      {
-        "book": "nahum",
-        "chapter": 3,
-        "verse": 18,
-        "raw": "נחום ג, יח",
-        "verse_index": 534,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 32,
-        "verse": 11,
-        "raw": "יחזקאל לב, יא",
-        "verse_index": 537,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 32,
-        "verse": 5,
-        "raw": "יחזקאל לב, ה",
-        "verse_index": 538,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 17,
-        "verse": 3,
-        "raw": "איוב יז, ג",
-        "verse_index": 551,
-        "field": "comments"
-      },
-      {
-        "book": "ecclesiastes",
-        "chapter": 10,
-        "verse": 9,
-        "raw": "קהלת י, ט",
-        "verse_index": 557,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 64,
-        "verse": 7,
-        "raw": "תהלים סד, ז",
-        "verse_index": 567,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 21,
-        "verse": 61,
-        "raw": "רות שהיו משיאין",
-        "verse_index": 590,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 26,
-        "verse": 5,
-        "raw": "שמות כו, ה",
-        "verse_index": 614,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 49,
-        "verse": 3,
-        "raw": "בראשית מט, ג",
-        "verse_index": 623,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 5,
-        "verse": 6,
-        "raw": "דניאל ה, ו",
-        "verse_index": 624,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 151,
-        "verse": 105,
-        "raw": "דברים נאמנים התקן",
-        "verse_index": 626,
-        "field": "hebrew"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 1,
-        "verse": 3,
-        "raw": "דברים אשר גם",
-        "verse_index": 644,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 31,
-        "verse": 40,
-        "raw": "איוב לא, מ",
-        "verse_index": 676,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 27,
-        "verse": 22,
-        "raw": "משלי כז, כב",
-        "verse_index": 685,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 3,
-        "verse": 3,
-        "raw": "דניאל ג, ג",
-        "verse_index": 698,
-        "field": "comments"
-      },
-      {
-        "book": "joshua",
-        "chapter": 35,
-        "verse": 97,
-        "raw": "יהושע הלך ליבנה",
-        "verse_index": 703,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 17,
-        "verse": 10,
-        "raw": "בראשית יז, י",
-        "verse_index": 705,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 7,
-        "verse": 80,
-        "raw": "בראשית רבה פרשת",
-        "verse_index": 705,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 25,
-        "verse": 14,
-        "raw": "תהלים כה, יד",
-        "verse_index": 705,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 12,
-        "verse": 2,
-        "raw": "שמות יב, ב",
-        "verse_index": 706,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 8,
-        "verse": 4,
-        "raw": "במדבר ח, ד",
-        "verse_index": 707,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 2,
-        "raw": "ויקרא יא, ב",
-        "verse_index": 708,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 2,
-        "raw": "ויקרא יא, ב",
-        "verse_index": 708,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 21,
-        "verse": 110,
-        "raw": "דברים היו קשין",
-        "verse_index": 709,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 4,
-        "raw": "ויקרא כג, ד",
-        "verse_index": 710,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 26,
-        "verse": 13,
-        "raw": "איוב כו, יג",
-        "verse_index": 716,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 16,
-        "verse": 4,
-        "raw": "איוב טז, ד",
-        "verse_index": 718,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 26,
-        "verse": 17,
-        "raw": "משלי כו, יז",
-        "verse_index": 730,
-        "field": "comments"
-      },
-      {
-        "book": "i-samuel",
-        "chapter": 20,
-        "verse": 27,
-        "raw": "שמואל א כ, כז",
-        "verse_index": 740,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 26,
-        "verse": 20,
-        "raw": "שמות כו, כ",
-        "verse_index": 750,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 18,
-        "verse": 4,
-        "raw": "איוב יח, ד",
-        "verse_index": 764,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 3,
-        "verse": 8,
-        "raw": "איוב ג, ח",
-        "verse_index": 766,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 24,
-        "raw": "ויקרא כג, כד",
-        "verse_index": 768,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 27,
-        "raw": "ויקרא כג, כז",
-        "verse_index": 769,
-        "field": "comments"
-      },
-      {
-        "book": "ii-kings",
-        "chapter": 18,
-        "verse": 26,
-        "raw": "מלכים ב יח, כו",
-        "verse_index": 770,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 28,
-        "verse": 18,
-        "raw": "במדבר כח, יח",
-        "verse_index": 772,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 28,
-        "verse": 25,
-        "raw": "במדבר כח, כה",
-        "verse_index": 772,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 4,
-        "verse": 2,
-        "raw": "דברים ד, ב",
-        "verse_index": 774,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 24,
-        "verse": 31,
-        "raw": "משלי כד, לא",
-        "verse_index": 785,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 13,
-        "verse": 17,
-        "raw": "איוב יג, יז",
-        "verse_index": 792,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 14,
-        "verse": 15,
-        "raw": "משלי יד, טו",
-        "verse_index": 797,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 2,
-        "verse": 4,
-        "raw": "יחזקאל ב, ד",
-        "verse_index": 804,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 13,
-        "verse": 4,
-        "raw": "איוב יג, ד",
-        "verse_index": 805,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 34,
-        "verse": 4,
-        "raw": "יחזקאל לד, ד",
-        "verse_index": 805,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 36,
-        "verse": 22,
-        "raw": "שמות לו, כב",
-        "verse_index": 806,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 4,
-        "verse": 2,
-        "raw": "דברים ד, ב",
-        "verse_index": 808,
-        "field": "comments"
-      },
-      {
-        "book": "ecclesiastes",
-        "chapter": 8,
-        "verse": 1,
-        "raw": "קהלת ח, א",
-        "verse_index": 813,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 13,
-        "verse": 11,
-        "raw": "יחזקאל יג, יא",
-        "verse_index": 821,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 6,
-        "verse": 9,
-        "raw": "יחזקאל ו, ט",
-        "verse_index": 823,
-        "field": "comments"
-      },
-      {
-        "book": "amos",
-        "chapter": 2,
-        "verse": 7,
-        "raw": "עמוס ב, ז",
-        "verse_index": 825,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 28,
-        "verse": 7,
-        "raw": "משלי כח, ז",
-        "verse_index": 826,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 62,
-        "verse": 50,
-        "raw": "רות נשברים מים",
-        "verse_index": 828,
-        "field": "hebrew"
-      },
-      {
-        "book": "psalms",
-        "chapter": 35,
-        "verse": 16,
-        "raw": "תהלים לה, טז",
-        "verse_index": 829,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 30,
-        "verse": 3,
-        "raw": "איוב ל, ג",
-        "verse_index": 830,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 5,
-        "verse": 21,
-        "raw": "שמות ה, כא",
-        "verse_index": 841,
-        "field": "comments"
-      },
-      {
-        "book": "hosea",
-        "chapter": 2,
-        "verse": 7,
-        "raw": "הושע ב, ז",
-        "verse_index": 844,
-        "field": "comments"
-      },
-      {
-        "book": "amos",
-        "chapter": 2,
-        "verse": 8,
-        "raw": "עמוס ב, ח",
-        "verse_index": 844,
-        "field": "comments"
-      },
-      {
-        "book": "joel",
-        "chapter": 30,
-        "verse": 180,
-        "raw": "יואל הכהן מיללער",
-        "verse_index": 848,
-        "field": "comments"
-      },
-      {
-        "book": "zechariah",
-        "chapter": 53,
-        "verse": 125,
-        "raw": "זכריה רומזת למשנה",
-        "verse_index": 849,
-        "field": "comments"
-      },
-      {
-        "book": "zechariah",
-        "chapter": 104,
-        "verse": 87,
-        "raw": "זכריה בפירושו הערבי",
-        "verse_index": 849,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 140,
-        "verse": 6,
-        "raw": "תהלים קמ, ו",
-        "verse_index": 849,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 81,
-        "verse": 90,
-        "raw": "דברים מלאים מכל",
-        "verse_index": 849,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 15,
-        "verse": 33,
-        "raw": "איוב טו, לג",
-        "verse_index": 852,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 21,
-        "verse": 10,
-        "raw": "משלי כא, י",
-        "verse_index": 853,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 27,
-        "verse": 11,
-        "raw": "איוב כז, יא",
-        "verse_index": 857,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 90,
-        "verse": 265,
-        "raw": "רות נכוחות ומזוקקות",
-        "verse_index": 862,
-        "field": "hebrew"
-      },
-      {
-        "book": "numbers",
-        "chapter": 22,
-        "verse": 26,
-        "raw": "במדבר כב, כו",
-        "verse_index": 865,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 7,
-        "verse": 12,
-        "raw": "דניאל ז, יב",
-        "verse_index": 870,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 16,
-        "verse": 9,
-        "raw": "דברים טז, ט",
-        "verse_index": 872,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 16,
-        "verse": 10,
-        "raw": "דברים טז, י",
-        "verse_index": 872,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 16,
-        "verse": 9,
-        "raw": "דברים טז, ט",
-        "verse_index": 876,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 10,
-        "verse": 3,
-        "raw": "דניאל י, ג",
-        "verse_index": 876,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 45,
-        "verse": 21,
-        "raw": "יחזקאל מה, כא",
-        "verse_index": 880,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 10,
-        "verse": 3,
-        "raw": "דניאל י, ג",
-        "verse_index": 880,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 15,
-        "raw": "ויקרא כג, טו",
-        "verse_index": 880,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 15,
-        "raw": "ויקרא כג, טו",
-        "verse_index": 881,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 15,
-        "raw": "ויקרא כג, טו",
-        "verse_index": 886,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 16,
-        "verse": 9,
-        "raw": "דברים טז, ט",
-        "verse_index": 886,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 24,
-        "verse": 15,
-        "raw": "ויקרא כד, טו",
-        "verse_index": 890,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 96,
-        "verse": 21,
-        "raw": "בראשית, כלומר היום",
-        "verse_index": 892,
-        "field": "comments"
-      },
-      {
-        "book": "nahum",
-        "chapter": 1,
-        "verse": 4,
-        "raw": "נחום א, ד",
-        "verse_index": 897,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 15,
-        "raw": "ויקרא כג, טו",
-        "verse_index": 899,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 3,
-        "raw": "ויקרא כג, ג",
-        "verse_index": 900,
-        "field": "comments"
-      },
-      {
-        "book": "lamentations",
-        "chapter": 41,
-        "verse": 1,
-        "raw": "איכה תאמר ראש",
-        "verse_index": 909,
-        "field": "hebrew"
-      },
-      {
-        "book": "ecclesiastes",
-        "chapter": 12,
-        "verse": 12,
-        "raw": "קהלת יב, יב",
-        "verse_index": 925,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 19,
-        "raw": "ויקרא כג, יט",
-        "verse_index": 927,
-        "field": "comments"
-      },
-      {
-        "book": "joshua",
-        "chapter": 2,
-        "verse": 56,
-        "raw": "יהושע בן נון",
-        "verse_index": 934,
-        "field": "hebrew"
-      },
-      {
-        "book": "joshua",
-        "chapter": 5,
-        "verse": 11,
-        "raw": "יהושע ה, יא",
-        "verse_index": 934,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 33,
-        "verse": 3,
-        "raw": "במדבר לג, ג",
-        "verse_index": 934,
-        "field": "comments"
-      },
-      {
-        "book": "lamentations",
-        "chapter": 2,
-        "verse": 7,
-        "raw": "איכה ב, ז",
-        "verse_index": 939,
-        "field": "comments"
-      },
-      {
-        "book": "amos",
-        "chapter": 5,
-        "verse": 24,
-        "raw": "עמוס ה, כד",
-        "verse_index": 941,
-        "field": "comments"
-      },
-      {
-        "book": "joshua",
-        "chapter": 5,
-        "verse": 11,
-        "raw": "יהושע ה, יא",
-        "verse_index": 943,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 23,
-        "verse": 14,
-        "raw": "ויקרא כג, יד",
-        "verse_index": 945,
-        "field": "comments"
-      },
-      {
-        "book": "joshua",
-        "chapter": 8,
-        "verse": 12,
-        "raw": "יהושע ח, יב",
-        "verse_index": 948,
-        "field": "comments"
-      },
-      {
-        "book": "i-samuel",
-        "chapter": 1,
-        "verse": 28,
-        "raw": "שמואל א א, כח",
-        "verse_index": 964,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 32,
-        "verse": 17,
-        "raw": "איוב לב, יז",
-        "verse_index": 967,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 23,
-        "verse": 12,
-        "raw": "איוב כג, יב",
-        "verse_index": 969,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 22,
-        "verse": 5,
-        "raw": "שמות כב, ה",
-        "verse_index": 987,
-        "field": "comments"
-      },
-      {
-        "book": "judges",
-        "chapter": 15,
-        "verse": 4,
-        "raw": "שופטים טו, ד",
-        "verse_index": 1001,
-        "field": "comments"
-      },
-      {
-        "book": "judges",
-        "chapter": 15,
-        "verse": 5,
-        "raw": "שופטים טו, ה",
-        "verse_index": 1005,
-        "field": "comments"
-      },
-      {
-        "book": "zephaniah",
-        "chapter": 1,
-        "verse": 17,
-        "raw": "צפניה א, יז",
-        "verse_index": 1009,
-        "field": "comments"
-      },
-      {
-        "book": "haggai",
-        "chapter": 1,
-        "verse": 4,
-        "raw": "חגי א, ד",
-        "verse_index": 1015,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 147,
-        "verse": 20,
-        "raw": "תהלים קמז, כ",
-        "verse_index": 1030,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 15,
-        "verse": 13,
-        "raw": "שמות טו, יג",
-        "verse_index": 1044,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 99,
-        "verse": 140,
-        "raw": "רות ולהחמיר קלים",
-        "verse_index": 1049,
-        "field": "hebrew"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 3,
-        "raw": "ויקרא יא, ג",
-        "verse_index": 1062,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 9,
-        "verse": 3,
-        "raw": "בראשית ט, ג",
-        "verse_index": 1066,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 30,
-        "verse": 45,
-        "raw": "רות כי המת",
-        "verse_index": 1067,
-        "field": "hebrew"
-      },
-      {
-        "book": "genesis",
-        "chapter": 9,
-        "verse": 4,
-        "raw": "בראשית ט, ד",
-        "verse_index": 1068,
-        "field": "comments"
-      },
-      {
-        "book": "amos",
-        "chapter": 2,
-        "verse": 11,
-        "raw": "עמוס ב, יא",
-        "verse_index": 1069,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 7,
-        "verse": 23,
-        "raw": "ויקרא ז, כג",
-        "verse_index": 1082,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 22,
-        "verse": 28,
-        "raw": "ויקרא כב, כח",
-        "verse_index": 1085,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 1,
-        "verse": 11,
-        "raw": "רות א, יא",
-        "verse_index": 1089,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 18,
-        "verse": 2,
-        "raw": "תהלים יח, ב",
-        "verse_index": 1089,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 25,
-        "verse": 22,
-        "raw": "בראשית כה, כב",
-        "verse_index": 1090,
-        "field": "comments"
-      },
-      {
-        "book": "ecclesiastes",
-        "chapter": 2,
-        "verse": 21,
-        "raw": "קהלת ב, כא",
-        "verse_index": 1092,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 119,
-        "verse": 166,
-        "raw": "תהלים קיט, קסו",
-        "verse_index": 1095,
-        "field": "comments"
-      },
-      {
-        "book": "genesis",
-        "chapter": 32,
-        "verse": 33,
-        "raw": "בראשית לב, לג",
-        "verse_index": 1099,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 14,
-        "verse": 5,
-        "raw": "דברים יד, ה",
-        "verse_index": 1108,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 39,
-        "raw": "ויקרא יא, לט",
-        "verse_index": 1111,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 40,
-        "raw": "ויקרא יא,מ",
-        "verse_index": 1111,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 6,
-        "verse": 19,
-        "raw": "במדבר ו, יט",
-        "verse_index": 1119,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 6,
-        "verse": 20,
-        "raw": "במדבר ו, כ",
-        "verse_index": 1119,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 61,
-        "verse": 40,
-        "raw": "דברים המותרים מן",
-        "verse_index": 1124,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 116,
-        "verse": 181,
-        "raw": "רות הקראים נמצא",
-        "verse_index": 1135,
-        "field": "comments"
-      },
-      {
-        "book": "hosea",
-        "chapter": 10,
-        "verse": 12,
-        "raw": "הושע י, יב",
-        "verse_index": 1138,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 8,
-        "verse": 22,
-        "raw": "משלי ח, כב",
-        "verse_index": 1142,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 8,
-        "verse": 24,
-        "raw": "משלי ח, כד",
-        "verse_index": 1142,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 144,
-        "verse": 12,
-        "raw": "תהלים קמד, יב",
-        "verse_index": 1160,
-        "field": "comments"
-      },
-      {
-        "book": "esther",
-        "chapter": 5,
-        "verse": 9,
-        "raw": "אסתר ה, ט",
-        "verse_index": 1161,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 119,
-        "verse": 61,
-        "raw": "תהלים קיט, סא",
-        "verse_index": 1162,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 21,
-        "verse": 21,
-        "raw": "איוב כא, כא",
-        "verse_index": 1168,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 15,
-        "verse": 19,
-        "raw": "ויקרא טו, יט",
-        "verse_index": 1183,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 41,
-        "raw": "ויקרא יא, מא",
-        "verse_index": 1186,
-        "field": "comments"
-      },
-      {
-        "book": "leviticus",
-        "chapter": 11,
-        "verse": 29,
-        "raw": "ויקרא יא, כט",
-        "verse_index": 1188,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 38,
-        "verse": 62,
-        "raw": "רות לחם להדיחה",
-        "verse_index": 1196,
-        "field": "hebrew"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 13,
-        "verse": 6,
-        "raw": "דברים יג, ו",
-        "verse_index": 1196,
-        "field": "comments"
-      },
-      {
-        "book": "ezra",
-        "chapter": 30,
-        "verse": 80,
-        "raw": "עזרא הכהן לכל",
-        "verse_index": 1205,
-        "field": "hebrew"
-      },
-      {
-        "book": "micah",
-        "chapter": 1,
-        "verse": 11,
-        "raw": "מיכה א, יא",
-        "verse_index": 1220,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 39,
-        "verse": 23,
-        "raw": "איוב לט, כג",
-        "verse_index": 1221,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 21,
-        "verse": 80,
-        "raw": "רות הוי הלילה",
-        "verse_index": 1231,
-        "field": "hebrew"
-      },
-      {
-        "book": "amos",
-        "chapter": 1,
-        "verse": 2,
-        "raw": "עמוס א, ב",
-        "verse_index": 1233,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 96,
-        "verse": 78,
-        "raw": "דברים שמנו חכמים",
-        "verse_index": 1247,
-        "field": "comments"
-      },
-      {
-        "book": "ii-samuel",
-        "chapter": 22,
-        "verse": 24,
-        "raw": "שמואל ב כב, כד",
-        "verse_index": 1253,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 71,
-        "verse": 110,
-        "raw": "רות הללו שמע",
-        "verse_index": 1263,
-        "field": "comments"
-      },
-      {
-        "book": "proverbs",
-        "chapter": 30,
-        "verse": 4,
-        "raw": "משלי ל, ד",
-        "verse_index": 1265,
-        "field": "comments"
-      },
-      {
-        "book": "song-of-songs",
-        "chapter": 5,
-        "verse": 1,
-        "raw": "שיר השירים ה, א",
-        "verse_index": 1268,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 18,
-        "verse": 13,
-        "raw": "רות האגדה הזאת",
-        "verse_index": 1268,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 41,
-        "verse": 100,
-        "raw": "דברים האלה על",
-        "verse_index": 1272,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 106,
-        "verse": 41,
-        "raw": "שמות המלאכים והשלך",
-        "verse_index": 1277,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 172,
-        "verse": 1,
-        "raw": "דברים המופלאים אשר",
-        "verse_index": 1278,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 41,
-        "verse": 76,
-        "raw": "שמות האלה יכולים",
-        "verse_index": 1278,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 2,
-        "verse": 21,
-        "raw": "דניאל ב, כא",
-        "verse_index": 1279,
-        "field": "comments"
-      },
-      {
-        "book": "joshua",
-        "chapter": 10,
-        "verse": 12,
-        "raw": "יהושע י, יב",
-        "verse_index": 1294,
-        "field": "comments"
-      },
-      {
-        "book": "hosea",
-        "chapter": 12,
-        "verse": 15,
-        "raw": "הושע יב, טו",
-        "verse_index": 1318,
-        "field": "comments"
-      },
-      {
-        "book": "i-samuel",
-        "chapter": 1,
-        "verse": 6,
-        "raw": "שמואל א א, ו",
-        "verse_index": 1321,
-        "field": "comments"
-      },
-      {
-        "book": "exodus",
-        "chapter": 18,
-        "verse": 101,
-        "raw": "שמות האברים הכעור",
-        "verse_index": 1336,
-        "field": "hebrew"
-      },
-      {
-        "book": "ruth",
-        "chapter": 41,
-        "verse": 1,
-        "raw": "רות האלה אתם",
-        "verse_index": 1339,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 14,
-        "verse": 117,
-        "raw": "רות הבאות, ואציין",
-        "verse_index": 1339,
-        "field": "comments"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 137,
-        "verse": 84,
-        "raw": "דברים מוטבעים בעורון",
-        "verse_index": 1342,
-        "field": "hebrew"
-      },
-      {
-        "book": "psalms",
-        "chapter": 89,
-        "verse": 7,
-        "raw": "תהלים פט, ז",
-        "verse_index": 1350,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 147,
-        "verse": 19,
-        "raw": "תהלים קמז, יט",
-        "verse_index": 1388,
-        "field": "comments"
-      },
-      {
-        "book": "job",
-        "chapter": 5,
-        "verse": 5,
-        "raw": "איוב ה, ה",
-        "verse_index": 1390,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 146,
-        "verse": 62,
-        "raw": "רות נעכרות מחוברות",
-        "verse_index": 1431,
-        "field": "hebrew"
-      },
-      {
-        "book": "ruth",
-        "chapter": 40,
-        "verse": 30,
-        "raw": "רות משם של",
-        "verse_index": 1442,
-        "field": "hebrew"
-      },
-      {
-        "book": "song-of-songs",
-        "chapter": 5,
-        "verse": 13,
-        "raw": "שיר השירים ה, יג",
-        "verse_index": 1471,
-        "field": "comments"
-      },
-      {
-        "book": "numbers",
-        "chapter": 35,
-        "verse": 5,
-        "raw": "במדבר לה, ה",
-        "verse_index": 1480,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 69,
-        "verse": 26,
-        "raw": "תהלים סט, כו",
-        "verse_index": 1482,
-        "field": "comments"
-      },
-      {
-        "book": "malachi",
-        "chapter": 5,
-        "verse": 13,
-        "raw": "מלאכי השרת, זו",
-        "verse_index": 1498,
-        "field": "comments"
-      },
-      {
-        "book": "malachi",
-        "chapter": 5,
         "verse": 37,
-        "raw": "מלאכי השרת ולא",
-        "verse_index": 1515,
-        "field": "hebrew"
-      },
-      {
-        "book": "malachi",
-        "chapter": 5,
-        "verse": 50,
-        "raw": "מלאכי השרת כלם",
-        "verse_index": 1529,
-        "field": "hebrew"
-      },
-      {
-        "book": "deuteronomy",
-        "chapter": 53,
-        "verse": 31,
-        "raw": "דברים ואמרו לא",
-        "verse_index": 1543,
-        "field": "hebrew"
-      },
-      {
-        "book": "genesis",
-        "chapter": 35,
-        "verse": 146,
-        "raw": "בראשית להם מתוקן",
-        "verse_index": 1549,
+        "raw": "Deut. 32:37",
+        "verse_index": 87,
         "field": "comments"
       },
       {
-        "book": "ruth",
-        "chapter": 71,
-        "verse": 96,
-        "raw": "רות הללו מימות",
-        "verse_index": 1549,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 30,
-        "verse": 115,
-        "raw": "רות, כי מרעה",
-        "verse_index": 1549,
-        "field": "comments"
-      },
-      {
-        "book": "ruth",
-        "chapter": 11,
-        "verse": 191,
-        "raw": "רות והם נמצאים",
-        "verse_index": 1560,
-        "field": "hebrew"
-      },
-      {
-        "book": "malachi",
-        "chapter": 5,
-        "verse": 14,
-        "raw": "מלאכי השרת תשובתו",
-        "verse_index": 1567,
-        "field": "hebrew"
-      },
-      {
-        "book": "exodus",
-        "chapter": 5,
+        "book": "zechariah",
+        "chapter": 14,
         "verse": 2,
-        "raw": "שמות ה, ב",
-        "verse_index": 1588,
-        "field": "comments"
-      },
-      {
-        "book": "daniel",
-        "chapter": 3,
-        "verse": 15,
-        "raw": "דניאל ג, טו",
-        "verse_index": 1590,
-        "field": "comments"
-      },
-      {
-        "book": "ezekiel",
-        "chapter": 42,
-        "verse": 12,
-        "raw": "יחזקאל מב, יב",
-        "verse_index": 1614,
-        "field": "comments"
-      },
-      {
-        "book": "i-kings",
-        "chapter": 6,
-        "verse": 9,
-        "raw": "מלכים א ו, ט",
-        "verse_index": 1614,
-        "field": "comments"
-      },
-      {
-        "book": "psalms",
-        "chapter": 87,
-        "verse": 7,
-        "raw": "תהלים פז, ז",
-        "verse_index": 1622,
+        "raw": "Zech. 14:2",
+        "verse_index": 88,
         "field": "comments"
       }
     ],
@@ -219532,26 +218188,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 639
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 880
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 881
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 886
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 899
       }
     ],
     "deuteronomy:25:5": [
@@ -220632,11 +219268,6 @@
         "verse_index": 228
       },
       {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 934
-      },
-      {
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 861
@@ -221030,11 +219661,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 699
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 202
       }
     ],
     "jeremiah:6:26": [
@@ -221467,11 +220093,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1724
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1066
       }
     ],
     "deuteronomy:12:27": [
@@ -223645,11 +222266,6 @@
         "text_id": "a-atta-qadosh",
         "text_title": "Atta Qadosh",
         "verse_index": 11
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1350
       }
     ],
     "isaiah:51:11": [
@@ -223823,6 +222439,11 @@
         "text_id": "royal-attire",
         "text_title": "Royal Attire",
         "verse_index": 7
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 8
       }
     ],
     "ezra:6:14": [
@@ -223992,12 +222613,7 @@
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
-        "verse_index": 774
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 808
+        "verse_index": 46
       },
       {
         "text_id": "deuteronomy-keter-torah",
@@ -224177,11 +222793,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2250
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 706
       }
     ],
     "numbers:28:11": [
@@ -225082,11 +223693,6 @@
         "verse_index": 1759
       },
       {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1082
-      },
-      {
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 979
@@ -225147,11 +223753,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1025
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 708
       }
     ],
     "deuteronomy:32:8": [
@@ -225357,11 +223958,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 416
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1188
       }
     ],
     "leviticus:11:42": [
@@ -225473,11 +224069,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1819
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 247
       }
     ],
     "genesis:50:23": [
@@ -225906,11 +224497,6 @@
         "text_id": "maaravi",
         "text_title": "The Six Principles of Faith and Laws of Slaughter",
         "verse_index": 36
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1085
       }
     ],
     "leviticus:23:11": [
@@ -226005,11 +224591,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 656
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 768
       }
     ],
     "psalms:95:1": [
@@ -226428,6 +225009,11 @@
         "text_id": "royal-attire",
         "text_title": "Royal Attire",
         "verse_index": 62
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 13
       }
     ],
     "jeremiah:2:28": [
@@ -226994,6 +225580,11 @@
         "text_id": "anochi-anochi",
         "text_title": "Anochi Anochi",
         "verse_index": 5
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 64
       }
     ],
     "isaiah:44:8": [
@@ -229778,11 +228369,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2151
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1183
       }
     ],
     "job:7:4": [
@@ -231889,11 +230475,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1753
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1068
       }
     ],
     "exodus:12:16": [
@@ -232726,11 +231307,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 412
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 705
       }
     ],
     "genesis:17:14": [
@@ -233618,6 +232194,11 @@
         "text_id": "ali-ibn-suleiman-genesis",
         "text_title": "Commentary on Genesis",
         "verse_index": 319
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 7
       }
     ],
     "genesis:27:35": [
@@ -234046,11 +232627,6 @@
         "text_id": "maaravi",
         "text_title": "The Six Principles of Faith and Laws of Slaughter",
         "verse_index": 42
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1099
       }
     ],
     "i-samuel:5:5": [
@@ -237287,11 +235863,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2302
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1480
       }
     ],
     "isaiah:46:7": [
@@ -237500,11 +236071,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 451
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 987
       }
     ],
     "ii-chronicles:13:11": [
@@ -237574,11 +236140,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2362
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1005
       },
       {
         "text_id": "deuteronomy-keter-torah",
@@ -238168,11 +236729,6 @@
         "text_id": "anochi-anochi",
         "text_title": "Anochi Anochi",
         "verse_index": 6
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1138
       }
     ],
     "deuteronomy:22:29": [
@@ -239326,6 +237882,11 @@
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 837
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 80
       }
     ],
     "ruth:46:86": [
@@ -240389,11 +238950,6 @@
         "verse_index": 94
       },
       {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1588
-      },
-      {
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 3
@@ -240771,11 +239327,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 712
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 231
       }
     ],
     "deuteronomy:36:61": [
@@ -242127,11 +240678,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1725
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 255
       }
     ],
     "psalms:119:62": [
@@ -242541,6 +241087,11 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 110
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 83
       }
     ],
     "psalms:90:1": [
@@ -242940,6 +241491,11 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2556
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 37
       },
       {
         "text_id": "sefer-milhamot",
@@ -244494,11 +243050,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 116
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 356
       }
     ],
     "psalms:63:1": [
@@ -244544,11 +243095,6 @@
         "text_id": "09-vayyeshev",
         "text_title": "Vayyeshev",
         "verse_index": 3
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 370
       }
     ],
     "psalms:5:2": [
@@ -245321,6 +243867,11 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 132
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 31
       }
     ],
     "numbers:20:24": [
@@ -246058,6 +244609,11 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 791
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 31
       }
     ],
     "numbers:30:4": [
@@ -246275,11 +244831,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 798
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1069
       }
     ],
     "leviticus:27:2": [
@@ -251640,11 +250191,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 572
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 805
       }
     ],
     "deuteronomy:71:61": [
@@ -253521,11 +252067,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 612
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 710
       }
     ],
     "deuteronomy:121:87": [
@@ -253669,21 +252210,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 354
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 296
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 306
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 349
       }
     ],
     "ezra:8:31": [
@@ -253701,16 +252227,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 72
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 324
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 345
       }
     ],
     "ruth:100:20": [
@@ -254223,11 +252739,6 @@
         "text_id": "palanquin",
         "text_title": "Palanquin",
         "verse_index": 84
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 750
       }
     ],
     "genesis:10:21": [
@@ -254240,6 +252751,11 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 349
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 25
       }
     ],
     "leviticus:7:16": [
@@ -254554,11 +253070,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 353
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1614
       }
     ],
     "ii-chronicles:3:2": [
@@ -254943,11 +253454,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 641
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 945
       }
     ],
     "exodus:40:2": [
@@ -255046,11 +253552,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 365
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 644
       }
     ],
     "numbers:29:20": [
@@ -255256,21 +253757,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 639
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 872
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 876
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 886
       }
     ],
     "deuteronomy:89:7": [
@@ -255780,16 +254266,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 612
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 934
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 943
       }
     ],
     "exodus:12:22": [
@@ -255960,11 +254436,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 592
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 934
       }
     ],
     "exodus:12:51": [
@@ -256078,16 +254549,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 225
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 876
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 880
       }
     ],
     "joshua:1:10": [
@@ -256893,11 +255354,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 602
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 900
       }
     ],
     "leviticus:23:7": [
@@ -259530,11 +257986,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 769
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 287
       }
     ],
     "psalms:119:148": [
@@ -260091,11 +258542,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 408
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 216
       }
     ],
     "hosea:4:17": [
@@ -261130,11 +259576,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1812
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1111
       }
     ],
     "leviticus:11:39": [
@@ -261197,11 +259638,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 1812
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1111
       }
     ],
     "deuteronomy:61:192": [
@@ -261706,11 +260142,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 956
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1186
       }
     ],
     "ruth:18:29": [
@@ -263721,11 +262152,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 462
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 326
       }
     ],
     "ruth:5:200": [
@@ -266460,11 +264886,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 604
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 231
       }
     ],
     "ruth:11:36": [
@@ -266795,11 +265216,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 388
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1119
       }
     ],
     "deuteronomy:35:69": [
@@ -267642,11 +266058,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 552
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 770
       }
     ],
     "deuteronomy:61:130": [
@@ -269152,11 +267563,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 533
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 614
       }
     ],
     "ezekiel:1:9": [
@@ -269209,11 +267615,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 692
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1321
       }
     ],
     "deuteronomy:22:13": [
@@ -270054,11 +268455,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2573
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1089
       },
       {
         "text_id": "deuteronomy-keter-torah",
@@ -271047,11 +269443,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 639
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1009
       }
     ],
     "deuteronomy:156:108": [
@@ -271841,11 +270232,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2202
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1090
       }
     ],
     "numbers:14:16": [
@@ -272113,11 +270499,6 @@
         "text_id": "kitab-al-anwar",
         "text_title": "Kitāb al-Anwār wa-l-Marāqib (The Book of Lights and Watchtowers)",
         "verse_index": 673
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1268
       }
     ],
     "ruth:127:8": [
@@ -274121,11 +272502,6 @@
         "text_id": "palanquin",
         "text_title": "Palanquin",
         "verse_index": 193
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 623
       }
     ],
     "psalms:78:51": [
@@ -274324,11 +272700,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 288
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 103
       },
       {
         "text_id": "deuteronomy-keter-torah",
@@ -274739,6 +273110,11 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 49
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 30
       }
     ],
     "jeremiah:32:19": [
@@ -275218,6 +273594,11 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 17
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 9
       }
     ],
     "nahum:2:6": [
@@ -275380,11 +273761,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 21
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 785
       }
     ],
     "ii-samuel:23:19": [
@@ -276185,11 +274561,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 81
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 740
       }
     ],
     "ruth:14:30": [
@@ -276272,11 +274643,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 72
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 349
       }
     ],
     "leviticus:23:27": [
@@ -276289,11 +274655,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 637
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 769
       }
     ],
     "ruth:1:16": [
@@ -277776,11 +276137,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 227
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 219
       }
     ],
     "ruth:14:246": [
@@ -278326,11 +276682,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 129
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1067
       }
     ],
     "ruth:30:31": [
@@ -278463,11 +276814,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 131
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1030
       }
     ],
     "ruth:12:130": [
@@ -281510,11 +279856,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 43
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 872
       }
     ],
     "psalms:107:27": [
@@ -281713,11 +280054,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 213
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 772
       }
     ],
     "leviticus:26:44": [
@@ -282700,11 +281036,6 @@
         "text_id": "maaravi",
         "text_title": "The Six Principles of Faith and Laws of Slaughter",
         "verse_index": 7
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1294
       }
     ],
     "i-samuel:30:17": [
@@ -286560,11 +284891,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 312
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1279
       }
     ],
     "ruth:106:27": [
@@ -287002,11 +285328,6 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 183
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 277
       }
     ],
     "psalms:119:4": [
@@ -287550,11 +285871,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 321
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 813
       }
     ],
     "i-kings:8:56": [
@@ -289138,11 +287454,6 @@
         "text_id": "shehita",
         "text_title": "Shehita",
         "verse_index": 8
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1108
       }
     ],
     "exodus:1:83": [
@@ -289333,11 +287644,6 @@
         "verse_index": 1024
       },
       {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1062
-      },
-      {
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 979
@@ -289488,11 +287794,6 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 191
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 927
       }
     ],
     "numbers:22:35": [
@@ -290326,11 +288627,6 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 19
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 494
       },
       {
         "text_id": "deuteronomy-keter-torah",
@@ -292245,11 +290541,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 473
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 512
       }
     ],
     "leviticus:13:32": [
@@ -293735,11 +292026,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 799
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 890
       }
     ],
     "numbers:12:1": [
@@ -294049,6 +292335,11 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 226
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 66
       }
     ],
     "deuteronomy:5:66": [
@@ -294118,11 +292409,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 542
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 825
       }
     ],
     "deuteronomy:27:20": [
@@ -296270,6 +294556,11 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 747
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 65
       }
     ],
     "deuteronomy:13:7": [
@@ -297768,7 +296059,7 @@
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
-        "verse_index": 165
+        "verse_index": 63
       },
       {
         "text_id": "deuteronomy-keter-torah",
@@ -297809,11 +296100,6 @@
         "text_id": "gan-eden",
         "text_title": "Gan Eden",
         "verse_index": 800
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1119
       }
     ],
     "numbers:6:11": [
@@ -300178,6 +298464,11 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 67
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 16
       }
     ],
     "job:4:18": [
@@ -300273,6 +298564,11 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 79
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 37
       }
     ],
     "deuteronomy:33:29": [
@@ -301216,7 +299512,7 @@
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
-        "verse_index": 148
+        "verse_index": 66
       }
     ],
     "deuteronomy:31:24": [
@@ -301509,11 +299805,6 @@
         "text_id": "1-foreword",
         "text_title": "The Sayings of Moshe",
         "verse_index": 241
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1160
       }
     ],
     "deuteronomy:6:3": [
@@ -301983,6 +300274,11 @@
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 939
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 30
       }
     ],
     "deuteronomy:96:16": [
@@ -302217,11 +300513,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 109
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 880
       }
     ],
     "zechariah:3:9": [
@@ -306934,11 +305225,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 795
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1196
       }
     ],
     "deuteronomy:18:20": [
@@ -307843,11 +306129,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 938
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 716
       }
     ],
     "isaiah:40:28": [
@@ -313677,11 +311958,6 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 3038
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 823
       }
     ],
     "exodus:29:9": [
@@ -313967,6 +312243,11 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2526
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 16
       }
     ],
     "ruth:41:41": [
@@ -315123,6 +313404,16 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2565
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 30
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 37
       }
     ],
     "ii-chronicles:23:2": [
@@ -315331,6 +313622,11 @@
         "text_id": "adderet-eliyahu",
         "text_title": "Adderet Eliyahu",
         "verse_index": 2569
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 14
       }
     ],
     "ruth:53:190": [
@@ -315939,14 +314235,12 @@
         "verse_index": 88
       }
     ],
-    "proverbs:5:4": [
+    "job:31:36": [
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
-        "verse_index": 2
-      }
-    ],
-    "job:31:36": [
+        "verse_index": 4
+      },
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
@@ -315954,6 +314248,11 @@
       }
     ],
     "ezekiel:16:10": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 4
+      },
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
@@ -315985,6 +314284,11 @@
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
+        "verse_index": 16
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
         "verse_index": 17
       }
     ],
@@ -315993,20 +314297,6 @@
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
         "verse_index": 24
-      }
-    ],
-    "genesis:25:15": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 25
-      }
-    ],
-    "ruth:8:2": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 30
       }
     ],
     "genesis:21:7": [
@@ -316021,13 +314311,6 @@
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
         "verse_index": 32
-      }
-    ],
-    "ecclesiastes:77:100": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 37
       }
     ],
     "genesis:44:21": [
@@ -316048,6 +314331,11 @@
       {
         "text_id": "sefer-milhamot",
         "text_title": "Sefer Milhamot",
+        "verse_index": 42
+      },
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
         "verse_index": 43
       }
     ],
@@ -316065,26 +314353,7 @@
         "verse_index": 51
       }
     ],
-    "deuteronomy:18:28": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 82
-      }
-    ],
-    "ruth:15:28": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 86
-      }
-    ],
     "numbers:23:9": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 102
-      },
       {
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
@@ -316093,1166 +314362,16 @@
     ],
     "psalms:3:9": [
       {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 106
-      },
-      {
         "text_id": "ekkon-lemmul-shabbat",
         "text_title": "Ekkon Lemmul Shabbat",
         "verse_index": 36
       }
     ],
-    "proverbs:16:1": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 114
-      }
-    ],
-    "exodus:144:52": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 137
-      }
-    ],
-    "psalms:119:70": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 143
-      }
-    ],
-    "job:33:33": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 163
-      }
-    ],
-    "deuteronomy:178:75": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 176
-      }
-    ],
-    "daniel:10:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 180
-      }
-    ],
-    "job:30:14": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 181
-      }
-    ],
-    "job:9:32": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 182
-      }
-    ],
-    "judges:9:24": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 183
-      }
-    ],
-    "numbers:25:5": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 186
-      }
-    ],
-    "i-samuel:6:12": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 188
-      }
-    ],
-    "proverbs:17:15": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 191
-      }
-    ],
-    "deuteronomy:20:78": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 215
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 216
-      }
-    ],
-    "joshua:78:94": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 216
-      }
-    ],
-    "i-samuel:2:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 220
-      }
-    ],
-    "job:6:19": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 225
-      }
-    ],
-    "i-samuel:30:6": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 231
-      }
-    ],
-    "deuteronomy:110:208": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 233
-      }
-    ],
-    "daniel:11:64": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 255
-      }
-    ],
-    "malachi:3:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 257
-      }
-    ],
-    "exodus:5:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 259
-      }
-    ],
-    "ruth:73:56": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 270
-      }
-    ],
-    "deuteronomy:41:66": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 271
-      }
-    ],
-    "proverbs:25:23": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 289
-      }
-    ],
-    "ezra:119:54": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 294
-      }
-    ],
-    "ezra:140:9": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 294
-      }
-    ],
-    "ezra:7:246": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 296
-      }
-    ],
-    "daniel:7:12": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 300
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 870
-      }
-    ],
-    "ezra:3:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 301
-      }
-    ],
-    "psalms:66:14": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 316
-      }
-    ],
-    "psalms:59:13": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 333
-      }
-    ],
-    "psalms:59:14": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 334
-      }
-    ],
-    "deuteronomy:18:74": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 363
-      }
-    ],
-    "job:16:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 366
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 718
-      }
-    ],
-    "psalms:84:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 370
-      }
-    ],
-    "ruth:39:42": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 382
-      }
-    ],
-    "ruth:16:83": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 382
-      }
-    ],
-    "daniel:4:11": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 383
-      }
-    ],
-    "psalms:18:8": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 391
-      }
-    ],
-    "exodus:9:3": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 416
-      }
-    ],
-    "ezekiel:27:32": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 423
-      }
-    ],
-    "psalms:147:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 429
-      }
-    ],
-    "nahum:2:13": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 454
-      }
-    ],
-    "exodus:15:10": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 456
-      }
-    ],
-    "job:41:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 458
-      }
-    ],
-    "ecclesiastes:116:20": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 460
-      }
-    ],
-    "job:20:26": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 462
-      }
-    ],
-    "job:30:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 463
-      }
-    ],
-    "job:11:20": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 464
-      }
-    ],
-    "obadiah:1:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 488
-      }
-    ],
-    "job:32:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 490
-      }
-    ],
-    "hosea:10:5": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 502
-      }
-    ],
-    "habakkuk:3:16": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 512
-      }
-    ],
-    "leviticus:7:10": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 527
-      }
-    ],
-    "nahum:3:18": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 532
-      },
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 534
-      }
-    ],
-    "deuteronomy:33:3": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 533
-      }
-    ],
-    "ezekiel:32:11": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 537
-      }
-    ],
-    "ezekiel:32:5": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 538
-      }
-    ],
-    "job:17:3": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 551
-      }
-    ],
-    "ecclesiastes:10:9": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 557
-      }
-    ],
-    "psalms:64:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 567
-      }
-    ],
-    "ruth:21:61": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 590
-      }
-    ],
-    "daniel:5:6": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 624
-      }
-    ],
-    "deuteronomy:151:105": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 626
-      }
-    ],
-    "job:31:40": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 676
-      }
-    ],
-    "proverbs:27:22": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 685
-      }
-    ],
-    "daniel:3:3": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 698
-      }
-    ],
-    "joshua:35:97": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 703
-      }
-    ],
-    "genesis:7:80": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 705
-      }
-    ],
-    "psalms:25:14": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 705
-      }
-    ],
-    "numbers:8:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 707
-      }
-    ],
-    "deuteronomy:21:110": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 709
-      }
-    ],
-    "proverbs:26:17": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 730
-      }
-    ],
-    "job:18:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 764
-      }
-    ],
-    "job:3:8": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 766
-      }
-    ],
-    "numbers:28:25": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 772
-      }
-    ],
-    "job:13:17": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 792
-      }
-    ],
-    "proverbs:14:15": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 797
-      }
-    ],
-    "ezekiel:2:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 804
-      }
-    ],
-    "job:13:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 805
-      }
-    ],
-    "exodus:36:22": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 806
-      }
-    ],
-    "ezekiel:13:11": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 821
-      }
-    ],
-    "proverbs:28:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 826
-      }
-    ],
-    "ruth:62:50": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 828
-      }
-    ],
-    "psalms:35:16": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 829
-      }
-    ],
-    "job:30:3": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 830
-      }
-    ],
-    "exodus:5:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 841
-      }
-    ],
-    "hosea:2:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 844
-      }
-    ],
-    "amos:2:8": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 844
-      }
-    ],
-    "joel:30:180": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 848
-      }
-    ],
-    "zechariah:53:125": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 849
-      }
-    ],
-    "zechariah:104:87": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 849
-      }
-    ],
-    "psalms:140:6": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 849
-      }
-    ],
-    "deuteronomy:81:90": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 849
-      }
-    ],
-    "job:15:33": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 852
-      }
-    ],
-    "proverbs:21:10": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 853
-      }
-    ],
-    "job:27:11": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 857
-      }
-    ],
-    "ruth:90:265": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 862
-      }
-    ],
-    "numbers:22:26": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 865
-      }
-    ],
-    "genesis:96:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 892
-      }
-    ],
-    "nahum:1:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 897
-      }
-    ],
-    "lamentations:41:1": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 909
-      }
-    ],
-    "ecclesiastes:12:12": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 925
-      }
-    ],
-    "lamentations:2:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 939
-      }
-    ],
-    "amos:5:24": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 941
-      }
-    ],
-    "joshua:8:12": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 948
-      }
-    ],
-    "i-samuel:1:28": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 964
-      }
-    ],
-    "job:32:17": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 967
-      }
-    ],
-    "job:23:12": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 969
-      }
-    ],
-    "judges:15:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1001
-      }
-    ],
-    "haggai:1:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1015
-      }
-    ],
-    "exodus:15:13": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1044
-      }
-    ],
-    "ruth:99:140": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1049
-      }
-    ],
-    "psalms:18:2": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1089
-      }
-    ],
-    "ecclesiastes:2:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1092
-      }
-    ],
-    "psalms:119:166": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1095
-      }
-    ],
-    "deuteronomy:61:40": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1124
-      }
-    ],
-    "ruth:116:181": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1135
-      }
-    ],
-    "proverbs:8:22": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1142
-      }
-    ],
-    "proverbs:8:24": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1142
-      }
-    ],
-    "esther:5:9": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1161
-      }
-    ],
-    "psalms:119:61": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1162
-      }
-    ],
-    "job:21:21": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1168
-      }
-    ],
-    "ruth:38:62": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1196
-      }
-    ],
-    "ezra:30:80": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1205
-      }
-    ],
-    "micah:1:11": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1220
-      }
-    ],
-    "job:39:23": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1221
-      }
-    ],
-    "ruth:21:80": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1231
-      }
-    ],
-    "amos:1:2": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1233
-      }
-    ],
-    "deuteronomy:96:78": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1247
-      }
-    ],
-    "ii-samuel:22:24": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1253
-      }
-    ],
-    "ruth:71:110": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1263
-      }
-    ],
-    "proverbs:30:4": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1265
-      }
-    ],
-    "song-of-songs:5:1": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1268
-      }
-    ],
-    "deuteronomy:41:100": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1272
-      }
-    ],
-    "exodus:106:41": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1277
-      }
-    ],
-    "deuteronomy:172:1": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1278
-      }
-    ],
-    "exodus:41:76": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1278
-      }
-    ],
-    "hosea:12:15": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1318
-      }
-    ],
-    "exodus:18:101": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1336
-      }
-    ],
-    "ruth:41:1": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1339
-      }
-    ],
     "ruth:14:117": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1339
-      },
       {
         "text_id": "deuteronomy-keter-torah",
         "text_title": "Deuteronomy - Keter Torah",
         "verse_index": 807
-      }
-    ],
-    "deuteronomy:137:84": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1342
-      }
-    ],
-    "psalms:147:19": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1388
-      }
-    ],
-    "job:5:5": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1390
-      }
-    ],
-    "ruth:146:62": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1431
-      }
-    ],
-    "ruth:40:30": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1442
-      }
-    ],
-    "song-of-songs:5:13": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1471
-      }
-    ],
-    "psalms:69:26": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1482
-      }
-    ],
-    "malachi:5:13": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1498
-      }
-    ],
-    "malachi:5:37": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1515
-      }
-    ],
-    "malachi:5:50": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1529
-      }
-    ],
-    "deuteronomy:53:31": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1543
-      }
-    ],
-    "genesis:35:146": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1549
-      }
-    ],
-    "ruth:71:96": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1549
-      }
-    ],
-    "ruth:30:115": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1549
-      }
-    ],
-    "ruth:11:191": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1560
-      }
-    ],
-    "malachi:5:14": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1567
-      }
-    ],
-    "daniel:3:15": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1590
-      }
-    ],
-    "ezekiel:42:12": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1614
-      }
-    ],
-    "psalms:87:7": [
-      {
-        "text_id": "sefer-milhamot",
-        "text_title": "Sefer Milhamot",
-        "verse_index": 1622
       }
     ],
     "jeremiah:2:6": [
@@ -319793,6 +316912,300 @@
         "text_id": "rahum-vehannun-rahem-alenu",
         "text_title": "Rahum Vehannun Rahem Alenu",
         "verse_index": 68
+      }
+    ],
+    "proverbs:8:4": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 2
+      }
+    ],
+    "proverbs:8:1": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 2
+      }
+    ],
+    "exodus:28:9": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 4
+      }
+    ],
+    "exodus:28:18": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 4
+      }
+    ],
+    "exodus:28:29": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 4
+      }
+    ],
+    "leviticus:10:16": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 7
+      }
+    ],
+    "isaiah:57:14": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 9
+      }
+    ],
+    "exodus:2:22": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 10
+      }
+    ],
+    "proverbs:8:14": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 11
+      }
+    ],
+    "proverbs:17:18": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 13
+      }
+    ],
+    "ezekiel:9:2": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 14
+      }
+    ],
+    "exodus:16:7": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 14
+      }
+    ],
+    "numbers:17:20": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 14
+      }
+    ],
+    "lamentations:3:36": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 16
+      }
+    ],
+    "isaiah:8:20": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 21
+      }
+    ],
+    "psalms:2:12": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 23
+      }
+    ],
+    "genesis:25:14": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 25
+      }
+    ],
+    "psalms:119:50": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 26
+      }
+    ],
+    "ezekiel:14:11": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 29
+      }
+    ],
+    "ezekiel:14:9": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 29
+      }
+    ],
+    "jeremiah:20:7": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 30
+      }
+    ],
+    "exodus:32:16": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 30
+      }
+    ],
+    "proverbs:12:18": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 31
+      }
+    ],
+    "jeremiah:2:22": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 35
+      }
+    ],
+    "isaiah:1:25": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 39
+      }
+    ],
+    "ezekiel:13:10": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 41
+      }
+    ],
+    "isaiah:40:9": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 45
+      }
+    ],
+    "song-of-songs:2:2": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 48
+      }
+    ],
+    "psalms:60:1": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 48
+      }
+    ],
+    "psalms:80:1": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 48
+      }
+    ],
+    "isaiah:24:5": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 50
+      }
+    ],
+    "deuteronomy:33:27": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 56
+      }
+    ],
+    "deuteronomy:26:15": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 56
+      }
+    ],
+    "deuteronomy:34:11": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 56
+      }
+    ],
+    "psalms:3:3": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 58
+      }
+    ],
+    "isaiah:43:9": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 64
+      }
+    ],
+    "psalms:31:19": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 65
+      }
+    ],
+    "isaiah:30:8": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 78
+      }
+    ],
+    "job:19:23": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 78
+      }
+    ],
+    "proverbs:25:1": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 83
+      }
+    ],
+    "deuteronomy:32:37": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 87
+      }
+    ],
+    "zechariah:14:2": [
+      {
+        "text_id": "sefer-milhamot",
+        "text_title": "Sefer Milhamot",
+        "verse_index": 88
       }
     ]
   }

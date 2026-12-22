@@ -1904,7 +1904,7 @@ function renderText() {
                                 <div class="verse-transliteration">${formatText(v.transliteration)}</div>
                             ` : ''}
                             ${(showEnglish || isEnglishOnly) && v.english ? `
-                                <div class="verse-english">${formatText(v.english)}</div>
+                                ${verseEnglishHtml(v)}
                             ` : ''}
                             ${hasArabic && showArabic && v.arabic ? `
                                 <div class="verse-arabic">${formatText(v.arabic)}</div>
@@ -1970,7 +1970,7 @@ function renderText() {
                                     <div class="verse-transliteration">${formatText(v.transliteration)}</div>
                                 ` : ''}
                                 ${(showEnglish || isEnglishOnly) && v.english ? `
-                                    <div class="verse-english">${formatText(v.english)}</div>
+                                    ${verseEnglishHtml(v)}
                                 ` : ''}
                             </div>
                         ` : ''}
@@ -2039,6 +2039,14 @@ function renderText() {
     applyPendingReaderNavigation();
 }
 
+// Poem lines may carry line_number, set at the right of the English, and english_literal, a
+// literal version set beneath the English in smaller type.
+function verseEnglishHtml(v) {
+    const lineNum = v.line_number ? `<span class="verse-line-num">${v.line_number}</span>` : '';
+    const literal = v.english_literal ? `<span class="verse-literal">${formatText(v.english_literal)}</span>` : '';
+    return `<div class="verse-english">${lineNum}${formatText(v.english)}${literal}</div>`;
+}
+
 // Format comments/footnotes - keeps [n] as styled inline number instead of superscript
 // boldTerms: if true, highlights the term being defined (for Liturgy/Commentary)
 // Crimson Pro sets the transliteration marks ʿ (ayin) and ʾ (alef) with about a quarter em of
@@ -2058,6 +2066,9 @@ function formatComments(text, boldTerms = false) {
     
     // Escape HTML first
     text = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    // A paragraph of Hebrew inside an English note, set right to left on its own line: {{heb:...}}
+    text = text.replace(/\{\{heb:([^}]+)\}\}/g, '<span class="fmt-he-block" lang="he" dir="rtl">$1</span>');
 
     // Inline typographic markers from the source (italic titles, small-caps, Hebrew snippets)
     text = text.replace(/\{\{em:([^}]+)\}\}/g, '<em>$1</em>');
@@ -2130,6 +2141,9 @@ function formatText(text, makeCitationsLinks = true) {
     
     // Escape HTML first
     text = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    // A paragraph of Hebrew inside an English note, set right to left on its own line: {{heb:...}}
+    text = text.replace(/\{\{heb:([^}]+)\}\}/g, '<span class="fmt-he-block" lang="he" dir="rtl">$1</span>');
     
     // Bold: **text**
     text = text.replace(/\*\*([^*]+)\*\*/g, '<strong class="fmt-bold">$1</strong>');
